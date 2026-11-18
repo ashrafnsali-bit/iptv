@@ -87,6 +87,21 @@ ESPN 8,https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 سبورتس غريد,https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
 ستاديوم,https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
 TYC سبورتس,https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+الكأس 1 🔒,https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
+الكأس 2 🔒,https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8
+الكأس 3 🔒,https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8
+الكأس 4 🔒,https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8
+الشارقة الرياضية 🔒,https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+أبوظبي الرياضية 1 🔒,https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_1/abudhabi_sports_1_hls_nd/index.m3u8
+أبوظبي الرياضية 2 🔒,https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_2/abudhabi_sports_2_hls_nd/index.m3u8
+دبي الرياضية 1 ⚠️,https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/chunklist.m3u8
+دبي الرياضية 2 ⚠️,https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8
+دبي الرياضية 3 ⚠️,https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/chunklist.m3u8
+دبي ريسينغ ⚠️,https://dmisdracta.cdn.mgmlcdn.com/events/smil:events.stream.smil/chunklist.m3u8
+دبي ريسينغ 2 ⚠️,https://dmithrvllta.cdn.mgmlcdn.com/dubairacing/smil:dubairacing.smil/chunklist.m3u8
+الكويت الرياضية (الرئيسية) ⚠️,https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+الرياضية الليبية 🔒,https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/libyasport1hd/playlist.m3u8
+برايم سبورت سوريا,https://cdn.bestream.io/prime/prime.m3u8
 🎬 أفلام,#genre#
 أفلام,https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 MBC بوليوود,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
