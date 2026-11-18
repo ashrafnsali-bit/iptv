@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-11-19",
   "epg": "http://epg.51zmt.top:8000/e.xml",
   "source": "iptv-org + قوائم مجانية عامة (تم التحقق من كل رابط قبل الإضافة)",
   "groups": [
@@ -2045,6 +2045,62 @@
       "logo": "",
       "group": "⚽ قنوات رياضية",
       "url": "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
+    },
+    {
+      "name": "ريال مدريد TV",
+      "tvgId": "RealMadridTV.es",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
+    },
+    {
+      "name": "CBS سبورتس HQ",
+      "tvgId": "CBSSportsHQ.us",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-sports-hq-us.png",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8"
+    },
+    {
+      "name": "CBS جولازو",
+      "tvgId": "CBSSportsGolazo.us",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-sports-golazo-network-us.png",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+    },
+    {
+      "name": "ESPN 8",
+      "tvgId": "ESPN8.us",
+      "logo": "",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+    },
+    {
+      "name": "فوكس سبورتس نيوز",
+      "tvgId": "FoxSportsNews.au",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox-sports-news-au.png",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
+    },
+    {
+      "name": "سبورتس غريد",
+      "tvgId": "SportsGrid.us",
+      "logo": "",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "ستاديوم",
+      "tvgId": "Stadium.us",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/stadium-us.png",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8"
+    },
+    {
+      "name": "TYC سبورتس",
+      "tvgId": "TyCSports.ar",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
     },
     {
       "name": "الجزيرة الإنجليزية",

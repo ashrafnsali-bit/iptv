@@ -27,3 +27,19 @@ https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 tvg-id="EurovisionSport.int" tvg-name="يوروفيجن سبورت" tvg-logo="" group-title="⚽ قنوات رياضية",يوروفيجن سبورت
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es" tvg-name="ريال مدريد TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="⚽ قنوات رياضية",ريال مدريد TV
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-name="CBS سبورتس HQ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-sports-hq-us.png" group-title="⚽ قنوات رياضية",CBS سبورتس HQ
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 tvg-id="CBSSportsGolazo.us" tvg-name="CBS جولازو" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-sports-golazo-network-us.png" group-title="⚽ قنوات رياضية",CBS جولازو
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-id="ESPN8.us" tvg-name="ESPN 8" tvg-logo="" group-title="⚽ قنوات رياضية",ESPN 8
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-name="فوكس سبورتس نيوز" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox-sports-news-au.png" group-title="⚽ قنوات رياضية",فوكس سبورتس نيوز
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="سبورتس غريد" tvg-logo="" group-title="⚽ قنوات رياضية",سبورتس غريد
+https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Stadium.us" tvg-name="ستاديوم" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/stadium-us.png" group-title="⚽ قنوات رياضية",ستاديوم
+https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TYC سبورتس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="⚽ قنوات رياضية",TYC سبورتس
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
