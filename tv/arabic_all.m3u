@@ -82,7 +82,7 @@ https://stream.shams.tv/hls/stream.m3u8
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="AlikhbariaSyria.sy" tvg-name="الإخبارية السورية" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp" group-title="📰 قنوات إخبارية",الإخبارية السورية
 http://185.9.2.18/chid_423/index.m3u8
-#EXTINF:-1 tvg-id="HalabTodayTV.sy" tvg-name="حلب اليوم" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="📰 قنوات إخبارية",حلب اليوم
+#EXTINF:-1 tvg-id="HalabTodayTV.sy" tvg-name="حلب اليوم" tvg-logo="" group-title="📰 قنوات إخبارية",حلب اليوم
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy" tvg-name="ولات" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="📰 قنوات إخبارية",ولات
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
