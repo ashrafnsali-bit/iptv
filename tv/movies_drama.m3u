@@ -1,0 +1,49 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+
+# ==================== 🎬 أفلام ====================
+#EXTINF:-1 tvg-id="Aflam.sa" tvg-name="أفلام" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="🎬 أفلام",أفلام
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC بوليوود" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="🎬 أفلام",MBC بوليوود
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="روتانا سينما" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="🎬 أفلام",روتانا سينما
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-name="روتانا سينما مصر" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="🎬 أفلام",روتانا سينما مصر
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaClassic.sa" tvg-name="روتانا كلاسيك" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="🎬 أفلام",روتانا كلاسيك
+https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="MoviesAction.sa" tvg-name="أفلام أكشن" tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="🎬 أفلام",أفلام أكشن
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+#EXTINF:-1 tvg-id="MoviesThriller.sa" tvg-name="أفلام إثارة" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="🎬 أفلام",أفلام إثارة
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+#EXTINF:-1 tvg-id="MixHollywood.eg" tvg-name="ميكس هوليوود" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="🎬 أفلام",ميكس هوليوود
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="آي فيلم عربي" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" group-title="🎬 أفلام",آي فيلم عربي
+https://live.presstv.co.uk/hls/ifilmar.m3u8
+#EXTINF:-1 tvg-id="ThikrayatTV.sa" tvg-name="ذكريات" tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="🎬 أفلام",ذكريات
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+#EXTINF:-1 tvg-id="NileDrama.eg" tvg-name="نايل دراما" tvg-logo="https://i.imgur.com/FasJFMM.png" group-title="🎬 أفلام",نايل دراما
+http://185.9.2.18/chid_352/index.m3u8
+#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="MBC 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-2-ae.png" group-title="🎬 أفلام",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
+
+# ==================== 📺 مسلسلات ودراما ====================
+#EXTINF:-1 tvg-id="MBCDrama.ae" tvg-name="MBC دراما" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="📺 مسلسلات ودراما",MBC دراما
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-name="MBC+ دراما" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="📺 مسلسلات ودراما",MBC+ دراما
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasrDrama.sa" tvg-name="MBC مصر دراما" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="📺 مسلسلات ودراما",MBC مصر دراما
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="MBCDramaUSA.us" tvg-name="MBC دراما أمريكا" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="📺 مسلسلات ودراما",MBC دراما أمريكا
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 tvg-id="RotanaDrama.sa" tvg-name="روتانا دراما" tvg-logo="https://i.imgur.com/btnhPjZ.png" group-title="📺 مسلسلات ودراما",روتانا دراما
+https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaComedy.sa" tvg-name="روتانا كوميدي" tvg-logo="https://i.imgur.com/IlT8U6S.png" group-title="📺 مسلسلات ودراما",روتانا كوميدي
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="BabAlHara.sa" tvg-name="باب الحارة" tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="📺 مسلسلات ودراما",باب الحارة
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+#EXTINF:-1 tvg-id="Maraya.sa" tvg-name="مرايا" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="📺 مسلسلات ودراما",مرايا
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanDrama.jo" tvg-name="الأردن دراما" tvg-logo="https://i.imgur.com/gvIAEsJ.png" group-title="📺 مسلسلات ودراما",الأردن دراما
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanComedy.jo" tvg-name="الأردن كوميدي" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="📺 مسلسلات ودراما",الأردن كوميدي
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8

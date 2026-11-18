@@ -1,0 +1,8 @@
+# تجاهل ملفات الاشتراكات الخاصة والسرية لحمايتها من الرفع على GitHub
+*subscription*
+*my_iptv*
+*private*
+*.secret
+.env
+tv/my_*.m3u
+tv/my_*.txt

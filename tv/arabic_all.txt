@@ -1,0 +1,309 @@
+📰 قنوات إخبارية,#genre#
+الجزيرة,https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8
+الجزيرة 2,https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+الجزيرة مباشر,https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+الجزيرة مباشر 24,https://live-hls-web-ajm24-gcp.thehlive.com/AJM24/index.m3u8
+العربية,https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+الحدث,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
+العربية الإنجليزية,https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+الإخبارية السعودية,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
+الشرق للأخبار,https://live-news.asharq.com/asharq.m3u8
+سكاي نيوز عربية,https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
+بي بي سي عربي,https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8
+فرانس 24 عربي,https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
+DW عربية,https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+TRT عربي,https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+روسيا اليوم,https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+CGTN عربية,https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
+قناة الغد,https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+الميادين,https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+المنار,https://edge.fastpublish.me/live/index.m3u8
+المشهد,https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
+اليوم,https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
+التلفزيون العربي,https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
+العربي 2,https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
+i24NEWS عربي,https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
+أخبار الكويت,https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
+عمان مباشر,https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
+العراقية الإخبارية,https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+الشرقية الإخبارية,https://indexforce.com/newshighres/mystream/playlist.m3u8
+روداو,https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
+كردستان 24,https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+كردسات الإخبارية,https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+بيام,https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+قناة 8,https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+آي نيوز,https://live.i-news.tv/hls/stream.m3u8
+الغدير,https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
+دجلة,https://ghaasiflu.online/Dijlah/index.m3u8
+أنوار 2,https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+شمس,https://stream.shams.tv/hls/stream.m3u8
+سوريا TV,https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+الإخبارية السورية,http://185.9.2.18/chid_423/index.m3u8
+حلب اليوم,https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+ولات,https://stream.badinan.xyz/welat/tv/playlist.m3u8
+مكملين,https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+المهرية,https://starmenajo.com/hls/almahriah/index.m3u8
+المسار,https://starmenajo.com/hls/almasar/index.m3u8
+المسيرة,https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+صحراء 24,https://live.saharamedias.net:3317/live/shara24live.m3u8
+AL24 الجزائر,https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8
+ميدي 1,https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
+ميدي 1 المغرب,https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+ميدي 1 أفريقيا,https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+فلسطين اليوم,https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
+معاً,https://htvmada.mada.ps:4443/maannews/index.m3u8
+النجاح الإخباري,https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+سراج,https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
+الحقيقة الدولية,https://ghaasiflu.online/alhqeqa/index.m3u8
+التغيير,https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+صوت لبنان,https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
+الوفاق,http://alwifaklive.info:1935/live/myStream/playlist.m3u8
+Red TV,https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+الجزيرة الإنجليزية,https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+📈 اقتصاد وأعمال,#genre#
+العربية أسواق,https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
+CNBC عربية,https://cnbc-live.akamaized.net/cnbc/master.m3u8
+بلومبرغ,https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
+CNBC بريطانيا,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+⚽ قنوات رياضية,#genre#
+البحرين الرياضية 1,https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+البحرين الرياضية 2,https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+العراقية الرياضية,https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+الأردن الرياضية,https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+الكويت الرياضية,https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+الرياضية المغربية,http://149.100.11.252:8000/play/a065/index.m3u8
+عمان الرياضية,https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+beIN سبورتس إكسترا,https://bein-xtra-bein.amagi.tv/playlist.m3u8
+FIFA+,https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+ريد بُل TV,https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+Trace سبورت ستارز,https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8
+DAZN كومبات,https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+يوروفيجن سبورت,https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+🎬 أفلام,#genre#
+أفلام,https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+MBC بوليوود,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+روتانا سينما,https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا سينما مصر,https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا كلاسيك,https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
+أفلام أكشن,https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+أفلام إثارة,https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+ميكس هوليوود,https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+آي فيلم عربي,https://live.presstv.co.uk/hls/ifilmar.m3u8
+ذكريات,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+نايل دراما,http://185.9.2.18/chid_352/index.m3u8
+MBC 2,http://185.9.2.18/chid_375/index.m3u8
+📺 مسلسلات ودراما,#genre#
+MBC دراما,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+MBC+ دراما,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+MBC مصر دراما,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+MBC دراما أمريكا,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+روتانا دراما,https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا كوميدي,https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+باب الحارة,https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+مرايا,https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+الأردن دراما,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+الأردن كوميدي,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
+👶 أطفال وكرتون,#genre#
+سبيستون,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/index.m3u8
+كرتون نتورك,http://149.100.11.252:8000/play/a056/index.m3u8
+نيكلوديون,http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+MBC 3,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+كوجي,https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
+سات 7 كيدز,https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+أفارين,https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+عمو يزيد,http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+أطفال ومواهب,https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+بيبي فيرست,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+🌍 وثائقية وعلوم,#genre#
+الجزيرة الوثائقية,https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8
+الشرق الوثائقية,https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+الشرق ديسكفري,https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+CGTN وثائقية,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+RT وثائقية,https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+كربلاء الوثائقية,https://ktvlive.online/stream/hls/ch3.m3u8
+العربية برامج,https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+ناسا TV 1,https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+🕌 قنوات إسلامية,#genre#
+قناة مكة,https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+القرآن الكريم,http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+السنة النبوية,http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+الرسالة,https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
+اقرأ,https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+اقرأ قرآن,https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+اقرأ أفريقيا وأوروبا,https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+المعارف,https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
+قطر القرآن الكريم,https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+البحرين القرآن,https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+الشارقة القرآن,https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+الساحات,https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+الاستقامة,https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
+الهدى,https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+بيس تي في,https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
+بيس تي في أردو,https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
+نور,https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
+الأئمة,https://alaimma.tv/live/index.m3u8
+الجوادين,https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
+العباسية,https://stream.alabbassia.com/live/alabbassia/index.m3u8
+بيت العباس,https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+الإمام الحسين 1,http://fa.imamhossaintv.com/live/ih1.m3u8
+الإمام الحسين 2,http://ar.imamhossaintv.com/live/ih2.m3u8
+الإمام الحسين 3,http://en.imamhossaintv.com/live/ih3.m3u8
+القرآن,https://ktvlive.online/stream/hls/ch1.m3u8
+الإرث النبوي,http://82.212.74.2:8000/live/7307.m3u8
+الكويت إثراء,https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+الكويت القرين,https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
+الثقلين,http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
+MTA3 العربية,https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+MTA 1,https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8
+تكبير,https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
+سفير,https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
+قناة 14 الوثائقية,https://ch14.tv/live/ch4teendoc/playlist.m3u8
+الصراط,https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
+الولاية,https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
+حبيب,https://ncdn.telewebion.ir/habib/live/playlist.m3u8
+🎵 موسيقى وطرب,#genre#
+MBC مود,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+MBC لاود,https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8
+روتانا موسيقى,https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا كليب,https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا خليجية,https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
+مزيكا,http://149.100.11.235:8080/Mazzika/index.m3u8
+نجوم FM,https://nogoumtv.nrpstream.com/hls/stream.m3u8
+طرب,https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
+بانوراما FM,https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
+أغاني أغاني,https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
+أرابيكا,http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
+ون تي في,https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
+إم إف إم,https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
+فلسطيني,https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
+الأردن أغاني,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
+ميلودي FM,https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
+موزاييك FM,https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+شدى,https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
+PMC,https://pmchls.wns.live/hls/stream.m3u8
+PMC رويال,https://pmcrohls.wns.live/hls/stream.m3u8
+وناسة,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
+فيروز,https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
+محمد عبده,https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
+ماجد المهندس,https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
+رابح صقر,https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
+راشد الماجد,https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
+عبدالمجيد عبدالله,https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
+🌴 قنوات الخليج,#genre#
+MBC 1,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+تلفزيون الكويت 1,https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
+تلفزيون عمان,https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
+تلفزيون البحرين,https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+البحرين الدولية,https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
+تلفزيون قطر,https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
+قطر 2,https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
+الريان,https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
+الريان القديم,https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
+QBC,https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8
+السعودية,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+السعودية الآن,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
+SBC,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
+تلفزيون الشارقة,https://svs.itworkscdn.net/smc1live/smc1tv.smil/playlist.m3u8
+الشارقة 2,https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
+عجمان,https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+الوسطى,https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
+الوسام,https://stream.addresses-sat.com/Alwesam/index.m3u8
+قناة 14,https://ch14.tv/live/ch4teenclip/playlist.m3u8
+🇪🇬 قنوات مصر,#genre#
+MBC مصر,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+MBC مصر 2,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+MBC 1 مصر,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+المصرية,http://185.9.2.18/chid_247/index.m3u8
+وطن مصر,https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
+الحياة,https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
+🇱🇧 قنوات الشام,#genre#
+LBC,https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
+LBC الدولية,http://185.9.2.18/chid_521/index.m3u8
+MTV لبنان,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+الجديد,http://185.9.2.18/chid_391/mono.m3u8
+OTV,https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
+المستقبل,https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
+تلفزيون لبنان,https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
+لنا,https://cdn.streamlane.tv/hls/ltv/master.m3u8
+الاتحاد,http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
+سينسس,http://31.14.41.69:8080/hls/sensesonline/index.m3u8
+التلفزيون الأردني,https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+عمّان,https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+كيفا,http://82.212.74.2:8000/live/7311.m3u8
+الأردن أرشيف,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
+السورية,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+الثانية,https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+روج آفا,https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+روناهي,https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
+فلسطين,https://pbc.furrera.ps/palestinehd/index.m3u8
+فلسطين مباشر,https://pbc.furrera.ps/palestinelivehd/index.m3u8
+أجيال,http://htvajyal.mada.ps:8888/ajyal/index.m3u8
+مساوا,https://pbc.furrera.ps/musawahd/index.m3u8
+وتر,http://htvint.mada.ps:8889/orient/index.m3u8
+راديو البلد,http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
+المدينة,https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
+وطن فلسطين,https://htvmada.mada.ps:4443/wattan/index.m3u8
+راجعين,https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+🇲🇦 قنوات المغرب العربي,#genre#
+القناة الثانية 2M,http://185.9.2.18/chid_218/index.m3u8
+2M Monde,https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+المغربية,http://185.9.2.18/chid_205/index.m3u8
+التلفزة الجزائرية 2,http://185.9.2.18/chid_347/index.m3u8
+CNA الجزائر,https://live.creacast.com/cna/stream/playlist.m3u8
+ليبيا الوطنية,https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
+التناصح,https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
+الوسط,https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8
+تلفزيون السودان,https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
+دبنقا,https://hls.dabangasudan.org/hls/stream.m3u8
+العالمية 2,http://82.212.74.98:8000/live/7815.m3u8
+RASD,https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
+إريتريا 1,https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
+اليمن اليوم,https://video.yementdy.tv/hls/yementoday.m3u8
+🇮🇶 قنوات العراق,#genre#
+العراقية,https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+الشرقية,http://185.9.2.18/chid_144/index.m3u8
+الرشيد,https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+الأولى العراقية,https://live.alawla.tv/hls/stream.m3u8
+MBC العراق,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+العراق المستقبل,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
+كردستان TV,https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+زاكروس,https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+كردسات,https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+UTV,https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+العراقية الكردية,https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+آفار,https://avr.host247.net/live/AvarTv/playlist.m3u8
+وار,https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
+كرد,https://kurdchhls.wns.live/hls/stream.m3u8
+ميكس كردي,https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
+عشتار,https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+أموژغاري,https://app-live.org/live/3268334b/index.m3u8
+فارموذا,https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+مانو,https://vmi747311.contaboserver.net/hls/livetv.m3u8
+🎓 ثقافة وتعليم,#genre#
+الثقافية السعودية,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+عمان الثقافية,https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+الكويت عربي,https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
+تلفزيون الكويت 2,https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+ستوري,https://136044159.r.cdnsun.net/storychannel.m3u8
+الحوار,https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+أكاديمية الطهاة,https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
+الأردن سياحة,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+الأردن مطبخ,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+🎭 منوعات وترفيه,#genre#
+MBC 4,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+MBC 5,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+MBC فارس,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+الشلال,https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
+القمر,https://streamer3.premio.link/alqamar/playlist.m3u8
+بيغ تايم,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+🌐 قنوات عالمية,#genre#
+CNN الدولية,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+سكاي نيوز,https://dash4.antik.sk/live/test_skynews/playlist.m3u8
+يورونيوز,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+TRT World,https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+CGTN,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+NHK اليابان,https://cdn.pishow.tv/ott/live/455/master.m3u8
+NBC News,https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+ABC News,https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
+فوكس نيوز,https://tvsen6.aynaott.com/foxnews/index.m3u8
+أريرانغ,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8

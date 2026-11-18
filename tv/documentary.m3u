@@ -1,0 +1,39 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+
+# ==================== 🌍 وثائقية وعلوم ====================
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-name="الجزيرة الوثائقية" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="🌍 وثائقية وعلوم",الجزيرة الوثائقية
+https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8
+#EXTINF:-1 tvg-id="AsharqDocumentary.sa" tvg-name="الشرق الوثائقية" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="🌍 وثائقية وعلوم",الشرق الوثائقية
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-name="الشرق ديسكفري" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="🌍 وثائقية وعلوم",الشرق ديسكفري
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN وثائقية" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="🌍 وثائقية وعلوم",CGTN وثائقية
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-name="RT وثائقية" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="🌍 وثائقية وعلوم",RT وثائقية
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq" tvg-name="كربلاء الوثائقية" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" group-title="🌍 وثائقية وعلوم",كربلاء الوثائقية
+https://ktvlive.online/stream/hls/ch3.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaPrograms.ae" tvg-name="العربية برامج" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="🌍 وثائقية وعلوم",العربية برامج
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NASATV.us" tvg-name="ناسا TV 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nasa-tv-us.png" group-title="🌍 وثائقية وعلوم",ناسا TV 1
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+
+# ==================== 🎓 ثقافة وتعليم ====================
+#EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa" tvg-name="الثقافية السعودية" tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg" group-title="🎓 ثقافة وتعليم",الثقافية السعودية
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+#EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="عمان الثقافية" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="🎓 ثقافة وتعليم",عمان الثقافية
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVArabe.kw" tvg-name="الكويت عربي" tvg-logo="https://i.imgur.com/jg3VAxO.png" group-title="🎓 ثقافة وتعليم",الكويت عربي
+https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTV2.kw" tvg-name="تلفزيون الكويت 2" tvg-logo="https://i.imgur.com/hB57mNh.png" group-title="🎓 ثقافة وتعليم",تلفزيون الكويت 2
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="ستوري" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="🎓 ثقافة وتعليم",ستوري
+https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-id="AlHiwarTV.uk" tvg-name="الحوار" tvg-logo="https://i.imgur.com/UjOxwdd.png" group-title="🎓 ثقافة وتعليم",الحوار
+https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MasterChefsAcademyTV.uk" tvg-name="أكاديمية الطهاة" tvg-logo="https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png" group-title="🎓 ثقافة وتعليم",أكاديمية الطهاة
+https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
+#EXTINF:-1 tvg-id="JordanTourism.jo" tvg-name="الأردن سياحة" tvg-logo="https://i.imgur.com/gpeIoU9.png" group-title="🎓 ثقافة وتعليم",الأردن سياحة
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanKitchen.jo" tvg-name="الأردن مطبخ" tvg-logo="https://i.imgur.com/B45qcQX.png" group-title="🎓 ثقافة وتعليم",الأردن مطبخ
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8

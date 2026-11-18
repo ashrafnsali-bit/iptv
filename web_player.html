@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPTV Pro Max - البث التلفزيوني المباشر</title>
+    <!-- Hls.js للتشغيل الفوري لروابط HLS / M3U8 -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 5px; height: 5px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #0b0f19; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+        .glass-card { background: rgba(15, 23, 42, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .channel-active { background: linear-gradient(135deg, rgba(99, 102, 241, 0.25) 0%, rgba(168, 85, 247, 0.2) 100%); border-color: #6366f1 !important; }
+    </style>
+</head>
+<body class="bg-[#07090e] text-slate-100 min-h-screen flex flex-col antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- شريط الرأس الاحترافي (Navbar) -->
+    <header class="bg-[#0b0f19]/90 border-b border-slate-800/80 px-4 md:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4 sticky top-0 z-50 backdrop-blur-md">
+        <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-rose-500 via-indigo-600 to-cyan-400 p-[2px] shadow-lg shadow-indigo-500/20">
+                <div class="w-full h-full bg-[#0b0f19] rounded-[14px] flex items-center justify-center">
+                    <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                    </svg>
+                </div>
+            </div>
+            <div>
+                <div class="flex items-center gap-2">
+                    <h1 class="text-xl font-black tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-100 to-indigo-300">IPTV PRO MAX</h1>
+                    <span class="bg-gradient-to-r from-rose-500 to-indigo-600 text-[10px] font-black px-2 py-0.5 rounded-md uppercase tracking-wider text-white shadow-sm">LIVE</span>
+                </div>
+                <p class="text-xs text-slate-400 flex items-center gap-1.5 mt-0.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span id="channel-counter">100+ قناة تلفزيونية احترافية مفتوحة</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- أزرار الإجراءات والبحث السريع -->
+        <div class="flex items-center gap-2.5">
+            <button id="open-sub-modal-btn" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white text-xs md:text-sm font-bold px-3.5 py-2.5 rounded-xl transition flex items-center gap-2 shadow-lg shadow-indigo-500/20">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                </svg>
+                <span>ربط اشتراك IPTV</span>
+            </button>
+            <label class="cursor-pointer bg-slate-900/90 hover:bg-slate-800 text-slate-200 text-xs md:text-sm font-medium px-3.5 py-2.5 rounded-xl border border-slate-700/80 transition flex items-center gap-2 shadow-sm">
+                <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path>
+                </svg>
+                <span>فتح ملف M3U</span>
+                <input type="file" id="m3u-file-input" accept=".m3u,.m3u8,.txt" class="hidden">
+            </label>
+        </div>
+    </header>
+
+    <!-- شريط تصنيفات التطبيق الاحترافي (Categories Bar) -->
+    <nav class="bg-[#090d16] border-b border-slate-800/60 px-4 md:px-8 py-2.5 overflow-x-auto custom-scrollbar flex items-center gap-2 sticky top-[69px] z-40 backdrop-blur">
+        <button class="filter-tab active flex items-center gap-1.5 bg-indigo-600 text-white text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition shadow-sm shadow-indigo-500/20" data-cat="all">
+            <span>🌐 الكل</span>
+            <span id="badge-all" class="bg-black/30 text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="favorites">
+            <span>⭐ المفضلة</span>
+            <span id="badge-fav" class="bg-amber-500/20 text-amber-300 text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="📰 قنوات إخبارية">
+            <span>📰 الأخبار</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="📈 اقتصاد وأعمال">
+            <span>📈 اقتصاد</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="⚽ قنوات رياضية">
+            <span>⚽ الرياضة</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🎬 أفلام">
+            <span>🎬 أفلام</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="📺 مسلسلات ودراما">
+            <span>📺 مسلسلات</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="👶 أطفال وكرتون">
+            <span>👶 أطفال</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🌍 وثائقية وعلوم">
+            <span>🌍 وثائقية</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🕌 قنوات إسلامية">
+            <span>🕌 إسلامية</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🎵 موسيقى وطرب">
+            <span>🎵 موسيقى</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🌴 قنوات الخليج">
+            <span>🌴 الخليج</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🇪🇬 قنوات مصر">
+            <span>🇪🇬 مصر</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🇱🇧 قنوات الشام">
+            <span>🇱🇧 الشام</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🇲🇦 قنوات المغرب العربي">
+            <span>🇲🇦 المغرب العربي</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🇮🇶 قنوات العراق">
+            <span>🇮🇶 العراق</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🎓 ثقافة وتعليم">
+            <span>🎓 ثقافة</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🎭 منوعات وترفيه">
+            <span>🎭 منوعات</span>
+        </button>
+        <button class="filter-tab flex items-center gap-1.5 bg-slate-900/80 hover:bg-slate-800 text-slate-300 text-xs font-semibold px-3.5 py-1.5 rounded-xl whitespace-nowrap transition border border-slate-800" data-cat="🌐 قنوات عالمية">
+            <span>🌐 عالمية</span>
+        </button>
+        </nav>
+
+    <!-- مساحة العرض المركزية (Grid layout) -->
+    <main class="flex-1 max-w-[1700px] w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        
+        <!-- مشغل الفيديو السينمائي والمعلومات (8 أعمدة) -->
+        <section class="lg:col-span-8 flex flex-col gap-4">
+            
+            <div class="relative aspect-video bg-black rounded-3xl overflow-hidden shadow-2xl border border-slate-800/80 flex items-center justify-center group">
+                <video id="main-video" controls autoplay playsinline class="w-full h-full object-contain"></video>
+                
+                <!-- رسالة التحميل والتنبيهات المخصصة -->
+                <div id="video-overlay" class="absolute inset-0 bg-[#07090e]/85 flex flex-col items-center justify-center gap-3.5 p-6 text-center hidden">
+                    <div id="overlay-spinner" class="w-12 h-12 border-[3px] border-indigo-500 border-t-transparent rounded-full animate-spin"></div>
+                    <p id="overlay-text" class="text-sm md:text-base font-semibold text-slate-200">جاري الاتصال وتجهيز البث المباشر...</p>
+                    <div id="cors-notice" class="hidden max-w-lg bg-indigo-950/50 border border-indigo-500/30 rounded-2xl p-4 text-xs text-indigo-200 mt-2 space-y-2">
+                        <p class="font-bold text-indigo-300">💡 تنبيه تشغيل المتصفح:</p>
+                        <p>بعض القنوات المشفرة أو المحمية تمنع المتصفحات من تشغيلها مباشرة (CORS). يمكنك الضغط على زر <b>"فتح الرابط المباشر"</b> لتشغيلها مباشرة أو فتح قائمة القنوات في برنامج <b>VLC</b> أو <b>TiviMate</b> للاستمتاع بجميع القنوات دون قيود.</p>
+                    </div>
+                </div>
+
+                <!-- شارة البث المباشر على الفيديو -->
+                <div class="absolute top-4 right-4 flex items-center gap-2 pointer-events-none opacity-80 group-hover:opacity-100 transition">
+                    <span class="flex items-center gap-1.5 bg-black/60 backdrop-blur-md border border-white/10 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg">
+                        <span class="w-2 h-2 rounded-full bg-rose-500 animate-ping"></span>
+                        <span>مباشر</span>
+                    </span>
+                    <span id="player-quality-tag" class="bg-indigo-600/80 backdrop-blur-md text-white text-[10px] font-bold px-2 py-1 rounded-md shadow-lg">HD</span>
+                </div>
+            </div>
+
+            <!-- بطاقة التحكم ومعلومات القناة الحالية -->
+            <div class="glass-card rounded-2xl p-4 md:p-5 flex flex-wrap items-center justify-between gap-4 shadow-xl">
+                <div class="flex items-center gap-4">
+                    <img id="current-logo" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/al-jazeera-qa.png" alt="Logo" class="w-16 h-16 object-contain bg-[#07090e] p-2 rounded-2xl border border-slate-800 shadow-inner">
+                    <div>
+                        <div class="flex items-center gap-2.5">
+                            <h2 id="current-title" class="text-lg md:text-xl font-bold text-white">الجزيرة الإخبارية</h2>
+                            <button id="toggle-favorite-btn" class="text-slate-500 hover:text-amber-400 transition" title="إضافة للمفضلة">
+                                <svg id="fav-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-2 mt-1">
+                            <span id="current-category" class="bg-indigo-500/15 text-indigo-300 text-xs font-medium px-2.5 py-0.5 rounded-lg border border-indigo-500/20">📰 قنوات إخبارية</span>
+                            <span class="text-slate-500 text-xs">•</span>
+                            <span class="text-emerald-400 text-xs font-semibold flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                                بث مباشر عالي الجودة
+                            </span>
+                        </div>
+                        <p id="current-url" class="text-[11px] text-slate-500 truncate max-w-xs md:max-w-md mt-1 font-mono">https://live-hls-web-aja.getaj.net/AJA/index.m3u8</p>
+                    </div>
+                </div>
+
+                <!-- أزرار الإجراءات الاحترافية -->
+                <div class="flex items-center gap-2 flex-wrap">
+                    <button id="reload-btn" class="bg-slate-800/90 hover:bg-slate-700 text-slate-200 text-xs font-semibold px-3 py-2 rounded-xl border border-slate-700 transition flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                        </svg>
+                        <span>تحديث البث</span>
+                    </button>
+                    <button id="copy-btn" class="bg-slate-800/90 hover:bg-slate-700 text-slate-200 text-xs font-semibold px-3 py-2 rounded-xl border border-slate-700 transition flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path>
+                        </svg>
+                        <span>نسخ الرابط</span>
+                    </button>
+                    <a id="open-direct-btn" href="#" target="_blank" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white text-xs font-semibold px-3.5 py-2 rounded-xl transition flex items-center gap-1.5 shadow-md shadow-indigo-600/20">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                        </svg>
+                        <span>فتح البث المباشر</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- تنبيه الاختصارات -->
+            <div class="flex items-center justify-between text-[11px] text-slate-500 px-2">
+                <span>اختصارات لوحة المفاتيح: <b>↑ / ↓</b> لتغيير القناة • <b>المسافة</b> للإيقاف/التشغيل • <b>F</b> لملء الشاشة</span>
+                <span>قنوات محدثة دورياً</span>
+            </div>
+        </section>
+
+        <!-- قائمة القنوات الاحترافية (4 أعمدة) -->
+        <aside class="lg:col-span-4 glass-card rounded-3xl p-4 flex flex-col h-[760px] gap-3.5 shadow-2xl">
+            
+            <!-- حقل البحث الذكي -->
+            <div class="relative">
+                <input type="text" id="search-input" placeholder="ابحث عن قناة أو دولة أو رياضة..." class="w-full bg-[#07090e] border border-slate-800 rounded-2xl pl-10 pr-4 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition shadow-inner">
+                <svg class="w-4 h-4 text-slate-500 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                </svg>
+            </div>
+
+            <!-- معلومات القائمة النشطة -->
+            <div class="flex items-center justify-between text-xs px-1 text-slate-400">
+                <span id="current-list-title" class="font-bold text-slate-300">جميع القنوات</span>
+                <span id="filtered-count" class="bg-slate-800 text-[11px] font-semibold px-2 py-0.5 rounded-full text-indigo-400">0 قناة</span>
+            </div>
+
+            <!-- قائمة القنوات القابلة للتمرير -->
+            <div id="channels-list" class="flex-1 overflow-y-auto space-y-2 pr-1 custom-scrollbar">
+                <!-- سيتم ملء القنوات ديناميكياً بواسطة JavaScript -->
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- نافذة إضافة اشتراك IPTV المنبثقة (Subscription Modal) -->
+    <div id="sub-modal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden">
+        <div class="glass-card bg-[#0b0f19] border border-slate-700/80 rounded-3xl max-w-lg w-full p-6 shadow-2xl relative">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-600/20 text-indigo-400 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </span>
+                    <h3 class="text-lg font-bold text-white">ربط اشتراك IPTV الخاص بك</h3>
+                </div>
+                <button id="close-sub-modal-btn" class="text-slate-400 hover:text-white transition p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- خيارات الربط -->
+            <div class="mt-4 space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">الخيار 1: رابط قائمة M3U المباشر (الأكثر شيوعاً)</label>
+                    <input type="url" id="sub-m3u-url" placeholder="http://example.com:8080/get.php?username=...&password=..." class="w-full bg-[#07090e] border border-slate-800 rounded-xl px-4 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 font-mono">
+                    <p class="text-[11px] text-slate-500 mt-1">ألصق رابط M3U أو M3U_Plus الذي أرسله لك مزود الخدمة.</p>
+                </div>
+
+                <div class="relative flex py-1 items-center">
+                    <div class="flex-grow border-t border-slate-800"></div>
+                    <span class="flex-shrink mx-3 text-slate-500 text-xs">أو عبر بيانات السيرفر (Xtream Codes)</span>
+                    <div class="flex-grow border-t border-slate-800"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">رابط السيرفر (Host & Port)</label>
+                        <input type="text" id="xtream-host" placeholder="http://server-domain.com:8080" class="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 font-mono">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">اسم المستخدم (Username)</label>
+                        <input type="text" id="xtream-user" placeholder="username" class="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 font-mono">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">كلمة المرور (Password)</label>
+                        <input type="password" id="xtream-pass" placeholder="••••••••" class="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 font-mono">
+                    </div>
+                </div>
+
+                <div class="bg-indigo-950/40 border border-indigo-500/20 rounded-xl p-3 text-[11px] text-indigo-300 flex items-start gap-2">
+                    <span class="text-indigo-400 font-bold shrink-0">🔒 الأمان:</span>
+                    <span>بيانات اشتراكك تُحفظ محلياً على متصفحك فقط (Local Storage) ولا تُرسل لأي خادم خارجي.</span>
+                </div>
+            </div>
+
+            <!-- أزرار الحفظ -->
+            <div class="mt-6 flex items-center justify-end gap-3">
+                <button id="cancel-sub-btn" class="bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold px-4 py-2.5 rounded-xl transition">إلغاء</button>
+                <button id="save-sub-btn" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition shadow-lg shadow-indigo-600/30 flex items-center gap-1.5">
+                    <span>تحميل القنوات والبدء</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // قاعدة بيانات القنوات الاحترافية المحدثة
+        const defaultChannels = [
+            // 📰 قنوات إخبارية
+            { name: "الجزيرة", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/7bRVpnu.png", url: "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8" },
+            { name: "الجزيرة 2", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/miq8O1Q.png", url: "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8" },
+            { name: "الجزيرة مباشر", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/X80DQvF.png", url: "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8" },
+            { name: "الجزيرة مباشر 24", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/LMCcIZ2.png", url: "https://live-hls-web-ajm24-gcp.thehlive.com/AJM24/index.m3u8" },
+            { name: "العربية", group: "📰 قنوات إخبارية", logo: "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png", url: "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8" },
+            { name: "الحدث", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/De4SEWE.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8" },
+            { name: "العربية الإنجليزية", group: "📰 قنوات إخبارية", logo: "https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png", url: "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8" },
+            { name: "الإخبارية السعودية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/WcRlHQm.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8" },
+            { name: "الشرق للأخبار", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/bqRC3sl.png", url: "https://live-news.asharq.com/asharq.m3u8" },
+            { name: "سكاي نيوز عربية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/SvjU4h6.png", url: "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8" },
+            { name: "بي بي سي عربي", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/ScyTG6P.png", url: "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8" },
+            { name: "فرانس 24 عربي", group: "📰 قنوات إخبارية", logo: "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png", url: "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8" },
+            { name: "DW عربية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/8MRNFb9.png", url: "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8" },
+            { name: "TRT عربي", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/dEfI2M9.png", url: "https://tv-trtarabi.medya.trt.com.tr/master.m3u8" },
+            { name: "روسيا اليوم", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/G8vGrn1.png", url: "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8" },
+            { name: "CGTN عربية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/AkFFrS7.png", url: "https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8" },
+            { name: "قناة الغد", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/ga6NXb9.png", url: "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8" },
+            { name: "الميادين", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/GtQOKeW.png", url: "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8" },
+            { name: "المنار", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/sOQLV7L.png", url: "https://edge.fastpublish.me/live/index.m3u8" },
+            { name: "المشهد", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/6G6fxs5.png", url: "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]" },
+            { name: "اليوم", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/rBixF3P.png", url: "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8" },
+            { name: "التلفزيون العربي", group: "📰 قنوات إخبارية", logo: "", url: "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8" },
+            { name: "العربي 2", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/Gp5mNea.png", url: "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8" },
+            { name: "i24NEWS عربي", group: "📰 قنوات إخبارية", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png", url: "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8" },
+            { name: "أخبار الكويت", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/erZ0Ol1.png", url: "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8" },
+            { name: "عمان مباشر", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/UkQTR5b.png", url: "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8" },
+            { name: "العراقية الإخبارية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/feQTXeZ.jpg", url: "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8" },
+            { name: "الشرقية الإخبارية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/PeAcXB9.png", url: "https://indexforce.com/newshighres/mystream/playlist.m3u8" },
+            { name: "روداو", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/Zo3IWOn.png", url: "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8" },
+            { name: "كردستان 24", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/9QWs2ms.png", url: "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8" },
+            { name: "كردسات الإخبارية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/F3XRwkt.png", url: "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8" },
+            { name: "بيام", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/qySEibb.png", url: "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8" },
+            { name: "قناة 8", group: "📰 قنوات إخبارية", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png", url: "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8" },
+            { name: "آي نيوز", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/9lOuzHQ.png", url: "https://live.i-news.tv/hls/stream.m3u8" },
+            { name: "الغدير", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/YPj6kXq.png", url: "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8" },
+            { name: "دجلة", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/kyzH3G5.png", url: "https://ghaasiflu.online/Dijlah/index.m3u8" },
+            { name: "شمس", group: "📰 قنوات إخبارية", logo: "https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg", url: "https://stream.shams.tv/hls/stream.m3u8" },
+            { name: "سوريا TV", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/FjuVuXF.jpeg", url: "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8" },
+            { name: "الإخبارية السورية", group: "📰 قنوات إخبارية", logo: "https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp", url: "http://185.9.2.18/chid_423/index.m3u8" },
+            { name: "حلب اليوم", group: "📰 قنوات إخبارية", logo: "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png", url: "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8" },
+            { name: "ولات", group: "📰 قنوات إخبارية", logo: "https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4", url: "https://stream.badinan.xyz/welat/tv/playlist.m3u8" },
+            { name: "مكملين", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/q7iVchl.png", url: "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8" },
+            { name: "المهرية", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/GgEeTNr.png", url: "https://starmenajo.com/hls/almahriah/index.m3u8" },
+            { name: "المسار", group: "📰 قنوات إخبارية", logo: "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU", url: "https://starmenajo.com/hls/almasar/index.m3u8" },
+            { name: "المسيرة", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/V055t5e.png", url: "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8" },
+            { name: "صحراء 24", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/pnzWYwT.png", url: "https://live.saharamedias.net:3317/live/shara24live.m3u8" },
+            { name: "AL24 الجزائر", group: "📰 قنوات إخبارية", logo: "", url: "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8" },
+            { name: "ميدي 1", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/3YsZPY6.jpeg", url: "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8" },
+            { name: "ميدي 1 المغرب", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/F5OFQsp.jpeg", url: "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8" },
+            { name: "ميدي 1 أفريقيا", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/a20DHnj.png", url: "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8" },
+            { name: "فلسطين اليوم", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/n8dSgx4.png", url: "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8" },
+            { name: "معاً", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/hRFa03k.png", url: "https://htvmada.mada.ps:4443/maannews/index.m3u8" },
+            { name: "النجاح الإخباري", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/c2bwn4G.png", url: "https://streaming.najah.edu:8443/hls/AlNajah.m3u8" },
+            { name: "سراج", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/1d25a9Q.png", url: "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8" },
+            { name: "الحقيقة الدولية", group: "📰 قنوات إخبارية", logo: "", url: "https://ghaasiflu.online/alhqeqa/index.m3u8" },
+            { name: "التغيير", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/YTyCBvB.png", url: "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8" },
+            { name: "صوت لبنان", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/f8WcqRY.png", url: "https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8" },
+            { name: "الوفاق", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/1vqhmNz.png", url: "http://alwifaklive.info:1935/live/myStream/playlist.m3u8" },
+            { name: "Red TV", group: "📰 قنوات إخبارية", logo: "https://i.imgur.com/bWwY885.png", url: "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8" },
+            { name: "الجزيرة الإنجليزية", group: "📰 قنوات إخبارية", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/al-jazeera-english-qa.png", url: "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8" },
+
+            // 📈 اقتصاد وأعمال
+            { name: "العربية أسواق", group: "📈 اقتصاد وأعمال", logo: "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png", url: "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8" },
+            { name: "CNBC عربية", group: "📈 اقتصاد وأعمال", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png", url: "https://cnbc-live.akamaized.net/cnbc/master.m3u8" },
+            { name: "بلومبرغ", group: "📈 اقتصاد وأعمال", logo: "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png", url: "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8" },
+            { name: "CNBC بريطانيا", group: "📈 اقتصاد وأعمال", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png", url: "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8" },
+
+            // ⚽ قنوات رياضية
+            { name: "البحرين الرياضية 1", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/fBpLsbC.png", url: "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8" },
+            { name: "البحرين الرياضية 2", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/ZkuZmIo.png", url: "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8" },
+            { name: "العراقية الرياضية", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/DrrlxTO.png", url: "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8" },
+            { name: "الأردن الرياضية", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/2EmrZPQ.png", url: "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8" },
+            { name: "الكويت الرياضية", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/l4oX0gf.png", url: "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8" },
+            { name: "الرياضية المغربية", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/XjzK3gZ.png", url: "http://149.100.11.252:8000/play/a065/index.m3u8" },
+            { name: "عمان الرياضية", group: "⚽ قنوات رياضية", logo: "https://i.imgur.com/1omi7p8.png", url: "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8" },
+            { name: "beIN سبورتس إكسترا", group: "⚽ قنوات رياضية", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png", url: "https://bein-xtra-bein.amagi.tv/playlist.m3u8" },
+            { name: "FIFA+", group: "⚽ قنوات رياضية", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fifa-plus-us.png", url: "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8" },
+            { name: "ريد بُل TV", group: "⚽ قنوات رياضية", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/red-bull-tv-at.png", url: "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8" },
+            { name: "Trace سبورت ستارز", group: "⚽ قنوات رياضية", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-sport-stars-fr.png", url: "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8" },
+            { name: "DAZN كومبات", group: "⚽ قنوات رياضية", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/dazn-combat-us.png", url: "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8" },
+            { name: "يوروفيجن سبورت", group: "⚽ قنوات رياضية", logo: "", url: "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8" },
+
+            // 🎬 أفلام
+            { name: "أفلام", group: "🎬 أفلام", logo: "https://i.imgur.com/cTLj7Yt.png", url: "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8" },
+            { name: "MBC بوليوود", group: "🎬 أفلام", logo: "https://i.imgur.com/TTAGFHG.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8" },
+            { name: "روتانا سينما", group: "🎬 أفلام", logo: "https://i.imgur.com/pGgp38I.png", url: "https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "روتانا سينما مصر", group: "🎬 أفلام", logo: "https://i.imgur.com/dGlKoLW.png", url: "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "روتانا كلاسيك", group: "🎬 أفلام", logo: "https://i.imgur.com/pMMUvkt.png", url: "https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "أفلام أكشن", group: "🎬 أفلام", logo: "https://i.imgur.com/NIVhISa.png", url: "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8" },
+            { name: "أفلام إثارة", group: "🎬 أفلام", logo: "https://i.imgur.com/JWihdcl.png", url: "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8" },
+            { name: "ميكس هوليوود", group: "🎬 أفلام", logo: "https://i.imgur.com/1ENdbZn.png", url: "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8" },
+            { name: "آي فيلم عربي", group: "🎬 أفلام", logo: "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png", url: "https://live.presstv.co.uk/hls/ifilmar.m3u8" },
+            { name: "ذكريات", group: "🎬 أفلام", logo: "https://i.imgur.com/AKa1X9d.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8" },
+            { name: "نايل دراما", group: "🎬 أفلام", logo: "https://i.imgur.com/FasJFMM.png", url: "http://185.9.2.18/chid_352/index.m3u8" },
+            { name: "MBC 2", group: "🎬 أفلام", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-2-ae.png", url: "http://185.9.2.18/chid_375/index.m3u8" },
+
+            // 📺 مسلسلات ودراما
+            { name: "MBC دراما", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/g5PWnqp.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8" },
+            { name: "MBC+ دراما", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/lxWdjXG.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8" },
+            { name: "MBC مصر دراما", group: "📺 مسلسلات ودراما", logo: "https://media0070.elcinema.com/tvguide/1399_1.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8" },
+            { name: "MBC دراما أمريكا", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/g5PWnqp.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8" },
+            { name: "روتانا دراما", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/btnhPjZ.png", url: "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "روتانا كوميدي", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/IlT8U6S.png", url: "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "باب الحارة", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/QtlnZbq.png", url: "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8" },
+            { name: "مرايا", group: "📺 مسلسلات ودراما", logo: "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png", url: "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8" },
+            { name: "الأردن دراما", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/gvIAEsJ.png", url: "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8" },
+            { name: "الأردن كوميدي", group: "📺 مسلسلات ودراما", logo: "https://i.imgur.com/DuwwoO2.png", url: "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8" },
+
+            // 👶 أطفال وكرتون
+            { name: "سبيستون", group: "👶 أطفال وكرتون", logo: "", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/index.m3u8" },
+            { name: "كرتون نتورك", group: "👶 أطفال وكرتون", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png", url: "http://149.100.11.252:8000/play/a056/index.m3u8" },
+            { name: "نيكلوديون", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/E84jnP8.png", url: "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8" },
+            { name: "MBC 3", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/PVt8OPN.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8" },
+            { name: "كوجي", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/zojMTP9.png", url: "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8" },
+            { name: "سات 7 كيدز", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/M0ik0i2.png", url: "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8" },
+            { name: "أفارين", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/6MnXD7g.png", url: "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8" },
+            { name: "عمو يزيد", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/L8UPGPC.png", url: "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8" },
+            { name: "أطفال ومواهب", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/Y2BqP9m.png", url: "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8" },
+            { name: "بيبي فيرست", group: "👶 أطفال وكرتون", logo: "https://i.imgur.com/WxLHBwu.png", url: "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8" },
+
+            // 🌍 وثائقية وعلوم
+            { name: "الجزيرة الوثائقية", group: "🌍 وثائقية وعلوم", logo: "https://i.imgur.com/5dNJlLo.png", url: "https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8" },
+            { name: "الشرق الوثائقية", group: "🌍 وثائقية وعلوم", logo: "https://i.imgur.com/v6VsFEt.png", url: "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8" },
+            { name: "الشرق ديسكفري", group: "🌍 وثائقية وعلوم", logo: "https://i.imgur.com/Czxi7yk.png", url: "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8" },
+            { name: "CGTN وثائقية", group: "🌍 وثائقية وعلوم", logo: "https://i.imgur.com/JHv0WxM.png", url: "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8" },
+            { name: "RT وثائقية", group: "🌍 وثائقية وعلوم", logo: "https://i.imgur.com/aeu5zIC.png", url: "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8" },
+            { name: "كربلاء الوثائقية", group: "🌍 وثائقية وعلوم", logo: "https://www.karbala-tv.iq/documentary/static/img/logo.png", url: "https://ktvlive.online/stream/hls/ch3.m3u8" },
+            { name: "العربية برامج", group: "🌍 وثائقية وعلوم", logo: "https://i.imgur.com/Hoc3cfO.png", url: "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8" },
+            { name: "ناسا TV 1", group: "🌍 وثائقية وعلوم", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nasa-tv-us.png", url: "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8" },
+
+            // 🕌 قنوات إسلامية
+            { name: "قناة مكة", group: "🕌 قنوات إسلامية", logo: "https://i.ibb.co/r2k71w5N/download.png", url: "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8" },
+            { name: "القرآن الكريم", group: "🕌 قنوات إسلامية", logo: "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png", url: "http://m.live.net.sa:1935/live/quran/gmswf.m3u8" },
+            { name: "السنة النبوية", group: "🕌 قنوات إسلامية", logo: "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png", url: "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8" },
+            { name: "الرسالة", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/7o4HgrP.png", url: "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "اقرأ", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/HPVsIa4.png", url: "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8" },
+            { name: "اقرأ قرآن", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/HPVsIa4.png", url: "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8" },
+            { name: "اقرأ أفريقيا وأوروبا", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/nUlZvSe.png", url: "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8" },
+            { name: "المعارف", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/QFnztgo.png", url: "https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8" },
+            { name: "قطر القرآن الكريم", group: "🕌 قنوات إسلامية", logo: "https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg", url: "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8" },
+            { name: "البحرين القرآن", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/er5hOK4.png", url: "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8" },
+            { name: "الشارقة القرآن", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/MxZlOvc.png", url: "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8" },
+            { name: "الساحات", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/UVndAta.png", url: "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8" },
+            { name: "الاستقامة", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/2FPtYZr.png", url: "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8" },
+            { name: "الهدى", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/1UUjU26.png", url: "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8" },
+            { name: "بيس تي في", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/rjgCM2B.png", url: "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8" },
+            { name: "بيس تي في أردو", group: "🕌 قنوات إسلامية", logo: "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg", url: "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8" },
+            { name: "نور", group: "🕌 قنوات إسلامية", logo: "https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg", url: "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8" },
+            { name: "الأئمة", group: "🕌 قنوات إسلامية", logo: "https://alaimma.tv/alaimma-logo.png", url: "https://alaimma.tv/live/index.m3u8" },
+            { name: "الجوادين", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/Eo3UYCK.png", url: "https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8" },
+            { name: "العباسية", group: "🕌 قنوات إسلامية", logo: "https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png", url: "https://stream.alabbassia.com/live/alabbassia/index.m3u8" },
+            { name: "بيت العباس", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/s8PfUQy.png", url: "https://live.beitolabbas.tv/live/beitolabbastv.m3u8" },
+            { name: "الإمام الحسين 1", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/pDdUvz7.png", url: "http://fa.imamhossaintv.com/live/ih1.m3u8" },
+            { name: "الإمام الحسين 2", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/IXVSPdJ.png", url: "http://ar.imamhossaintv.com/live/ih2.m3u8" },
+            { name: "الإمام الحسين 3", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/emQRHQZ.png", url: "http://en.imamhossaintv.com/live/ih3.m3u8" },
+            { name: "القرآن", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/lqVwrAF.png", url: "https://ktvlive.online/stream/hls/ch1.m3u8" },
+            { name: "الإرث النبوي", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/iYibJxK.png", url: "http://82.212.74.2:8000/live/7307.m3u8" },
+            { name: "الكويت إثراء", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/hqEbc49.png", url: "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8" },
+            { name: "الكويت القرين", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/naVEZtj.png", url: "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8" },
+            { name: "الثقلين", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/u02FSgI.png", url: "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8" },
+            { name: "MTA3 العربية", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/m3PEldJ.png", url: "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8" },
+            { name: "MTA 1", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/bYiRfAg.png", url: "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8" },
+            { name: "تكبير", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/Cvnps2J.jpg", url: "https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8" },
+            { name: "سفير", group: "🕌 قنوات إسلامية", logo: "https://image.roku.com/developer_channels/prod/8389e15af8fe49ac7c36d201c24ebf62fbe5b22897c2879ca26ae936e0ed308d.png", url: "https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8" },
+            { name: "قناة 14 الوثائقية", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/pHpFGeg.png", url: "https://ch14.tv/live/ch4teendoc/playlist.m3u8" },
+            { name: "الصراط", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/ps4Gtj0.png", url: "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8" },
+            { name: "الولاية", group: "🕌 قنوات إسلامية", logo: "https://i.imgur.com/OI1HQv5.png", url: "https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8" },
+            { name: "حبيب", group: "🕌 قنوات إسلامية", logo: "https://i.ibb.co/spZRy7mg/habib.png", url: "https://ncdn.telewebion.ir/habib/live/playlist.m3u8" },
+
+            // 🎵 موسيقى وطرب
+            { name: "MBC مود", group: "🎵 موسيقى وطرب", logo: "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8" },
+            { name: "MBC لاود", group: "🎵 موسيقى وطرب", logo: "", url: "https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8" },
+            { name: "روتانا موسيقى", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/2zFQbQi.png", url: "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "روتانا كليب", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/nhREk0o.png", url: "https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "روتانا خليجية", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/6HMluzv.png", url: "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "مزيكا", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/P7PUHIx.png", url: "http://149.100.11.235:8080/Mazzika/index.m3u8" },
+            { name: "نجوم FM", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/krp3kgv.png", url: "https://nogoumtv.nrpstream.com/hls/stream.m3u8" },
+            { name: "طرب", group: "🎵 موسيقى وطرب", logo: "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png", url: "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8" },
+            { name: "بانوراما FM", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/JkDD3bK.png", url: "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8" },
+            { name: "أغاني أغاني", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/o6HSfNg.png", url: "https://cdn.streamlane.tv/hls/aghanitv/index.m3u8" },
+            { name: "أرابيكا", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/sTOoDy1.png", url: "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8" },
+            { name: "ون تي في", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/O4DuR9G.png", url: "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8" },
+            { name: "إم إف إم", group: "🎵 موسيقى وطرب", logo: "https://www.mtv.com.lb/images/header/mfm-logo.svg", url: "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8" },
+            { name: "فلسطيني", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/6B3Cims.png", url: "https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8" },
+            { name: "الأردن أغاني", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/1DE7Gmw.png", url: "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8" },
+            { name: "ميلودي FM", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/J8omcNz.png", url: "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8" },
+            { name: "موزاييك FM", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/GDUykah.png", url: "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR" },
+            { name: "شدى", group: "🎵 موسيقى وطرب", logo: "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png", url: "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8" },
+            { name: "PMC", group: "🎵 موسيقى وطرب", logo: "https://i.imgur.com/AbrHI7K.png", url: "https://pmchls.wns.live/hls/stream.m3u8" },
+            { name: "PMC رويال", group: "🎵 موسيقى وطرب", logo: "", url: "https://pmcrohls.wns.live/hls/stream.m3u8" },
+            { name: "وناسة", group: "🎵 موسيقى وطرب", logo: "", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8" },
+            { name: "فيروز", group: "🎵 موسيقى وطرب", logo: "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png", url: "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8" },
+            { name: "محمد عبده", group: "🎵 موسيقى وطرب", logo: "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png", url: "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8" },
+            { name: "ماجد المهندس", group: "🎵 موسيقى وطرب", logo: "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg", url: "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8" },
+            { name: "رابح صقر", group: "🎵 موسيقى وطرب", logo: "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png", url: "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8" },
+            { name: "راشد الماجد", group: "🎵 موسيقى وطرب", logo: "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp", url: "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8" },
+            { name: "عبدالمجيد عبدالله", group: "🎵 موسيقى وطرب", logo: "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png", url: "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8" },
+
+            // 🌴 قنوات الخليج
+            { name: "MBC 1", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/CiA3plN.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8" },
+            { name: "تلفزيون الكويت 1", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/kG0d8Ay.png", url: "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8" },
+            { name: "تلفزيون عمان", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/rBftT9x.png", url: "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8" },
+            { name: "تلفزيون البحرين", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/LTD0jIm.png", url: "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8" },
+            { name: "البحرين الدولية", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/t6Lmntr.png", url: "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8" },
+            { name: "تلفزيون قطر", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/N5RB4sp.png", url: "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8" },
+            { name: "قطر 2", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/iWJxDUm.png", url: "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8" },
+            { name: "الريان", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/Ts3RjTV.png", url: "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8" },
+            { name: "الريان القديم", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/4qB5iN0.png", url: "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8" },
+            { name: "QBC", group: "🌴 قنوات الخليج", logo: "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg", url: "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8" },
+            { name: "السعودية", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/GRQTndk.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8" },
+            { name: "السعودية الآن", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/sEOjApe.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8" },
+            { name: "SBC", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/9JSQglj.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8" },
+            { name: "تلفزيون الشارقة", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/Oz2bPOt.png", url: "https://svs.itworkscdn.net/smc1live/smc1tv.smil/playlist.m3u8" },
+            { name: "الشارقة 2", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/Wd3Xvd1.png", url: "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8" },
+            { name: "عجمان", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/hVNIwgE.png", url: "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8" },
+            { name: "الوسطى", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/zgMqQPQ.png", url: "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8" },
+            { name: "الوسام", group: "🌴 قنوات الخليج", logo: "https://i.imgur.com/rtqVAxf.png", url: "https://stream.addresses-sat.com/Alwesam/index.m3u8" },
+            { name: "قناة 14", group: "🌴 قنوات الخليج", logo: "", url: "https://ch14.tv/live/ch4teenclip/playlist.m3u8" },
+
+            // 🇪🇬 قنوات مصر
+            { name: "MBC مصر", group: "🇪🇬 قنوات مصر", logo: "https://i.imgur.com/o2elx0u.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8" },
+            { name: "MBC مصر 2", group: "🇪🇬 قنوات مصر", logo: "https://i.imgur.com/KHo7Gtn.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8" },
+            { name: "MBC 1 مصر", group: "🇪🇬 قنوات مصر", logo: "https://i.imgur.com/CiA3plN.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8" },
+            { name: "المصرية", group: "🇪🇬 قنوات مصر", logo: "https://i.ibb.co/Kx7wmXCQ/almasriya.png", url: "http://185.9.2.18/chid_247/index.m3u8" },
+            { name: "وطن مصر", group: "🇪🇬 قنوات مصر", logo: "https://i.imgur.com/pZyKaUH.png", url: "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8" },
+            { name: "الحياة", group: "🇪🇬 قنوات مصر", logo: "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/egypt/al-hayat-tv-eg.png", url: "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8" },
+
+            // 🇱🇧 قنوات الشام
+            { name: "LBC", group: "🇱🇧 قنوات الشام", logo: "", url: "https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8" },
+            { name: "LBC الدولية", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/h26xtUv.png", url: "http://185.9.2.18/chid_521/index.m3u8" },
+            { name: "MTV لبنان", group: "🇱🇧 قنوات الشام", logo: "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8" },
+            { name: "الجديد", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/CfxR8o3.png", url: "http://185.9.2.18/chid_391/mono.m3u8" },
+            { name: "OTV", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/toxFMeY.png", url: "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8" },
+            { name: "المستقبل", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/OaqEpwe.png", url: "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8" },
+            { name: "تلفزيون لبنان", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/5VPYxJi.png", url: "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8" },
+            { name: "لنا", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/xPoycVY.png", url: "https://cdn.streamlane.tv/hls/ltv/master.m3u8" },
+            { name: "الاتحاد", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/QMUjPXx.png", url: "http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8" },
+            { name: "سينسس", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/hnTx8eK.png", url: "http://31.14.41.69:8080/hls/sensesonline/index.m3u8" },
+            { name: "التلفزيون الأردني", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/0XozB5N.png", url: "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8" },
+            { name: "عمّان", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/5l7kw0b.png", url: "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8" },
+            { name: "كيفا", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/zGGeSQg.png", url: "http://82.212.74.2:8000/live/7311.m3u8" },
+            { name: "الأردن أرشيف", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/8UrCl4k.png", url: "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8" },
+            { name: "السورية", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/8FILgXT.jpeg", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8" },
+            { name: "الثانية", group: "🇱🇧 قنوات الشام", logo: "https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg", url: "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8" },
+            { name: "روج آفا", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/42noysO.png", url: "https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8" },
+            { name: "روناهي", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/JSvJpD8.png", url: "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8" },
+            { name: "فلسطين", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/4B5FvmX.png", url: "https://pbc.furrera.ps/palestinehd/index.m3u8" },
+            { name: "فلسطين مباشر", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/68llVTZ.png", url: "https://pbc.furrera.ps/palestinelivehd/index.m3u8" },
+            { name: "أجيال", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/i6Y7beR.jpg", url: "http://htvajyal.mada.ps:8888/ajyal/index.m3u8" },
+            { name: "مساوا", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/GB2Q9kl.png", url: "https://pbc.furrera.ps/musawahd/index.m3u8" },
+            { name: "وتر", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/jdr22Sk.jpeg", url: "http://htvint.mada.ps:8889/orient/index.m3u8" },
+            { name: "راديو البلد", group: "🇱🇧 قنوات الشام", logo: "https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png", url: "http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8" },
+            { name: "المدينة", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/NVOeM3P.png", url: "https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8" },
+            { name: "وطن فلسطين", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/sf2A9vT.png", url: "https://htvmada.mada.ps:4443/wattan/index.m3u8" },
+            { name: "راجعين", group: "🇱🇧 قنوات الشام", logo: "https://i.imgur.com/6Cx22ya.png", url: "https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8" },
+
+            // 🇲🇦 قنوات المغرب العربي
+            { name: "القناة الثانية 2M", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/PJYTfHi.png", url: "http://185.9.2.18/chid_218/index.m3u8" },
+            { name: "2M Monde", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/MvpntzA.png", url: "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8" },
+            { name: "المغربية", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/7GaahYh.png", url: "http://185.9.2.18/chid_205/index.m3u8" },
+            { name: "التلفزة الجزائرية 2", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/VEb631f.png", url: "http://185.9.2.18/chid_347/index.m3u8" },
+            { name: "CNA الجزائر", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/Ki3ySUE.png", url: "https://live.creacast.com/cna/stream/playlist.m3u8" },
+            { name: "ليبيا الوطنية", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/KSUny9D.jpeg", url: "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8" },
+            { name: "التناصح", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/iBAhM2v.png", url: "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8" },
+            { name: "الوسط", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/f9pL2NE.png", url: "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8" },
+            { name: "تلفزيون السودان", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/XUPAYAA.png", url: "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8" },
+            { name: "دبنقا", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/BH1N6TA.png", url: "https://hls.dabangasudan.org/hls/stream.m3u8" },
+            { name: "العالمية 2", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/5FrE3Nv.png", url: "http://82.212.74.98:8000/live/7815.m3u8" },
+            { name: "RASD", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/9Pb8806.png", url: "https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8" },
+            { name: "إريتريا 1", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/bTR0Huw.png", url: "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8" },
+            { name: "اليمن اليوم", group: "🇲🇦 قنوات المغرب العربي", logo: "https://i.imgur.com/8TzcJu5.png", url: "https://video.yementdy.tv/hls/yementoday.m3u8" },
+
+            // 🇮🇶 قنوات العراق
+            { name: "العراقية", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/8qQouTW.jpg", url: "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8" },
+            { name: "الشرقية", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/mJIG5IV.png", url: "http://185.9.2.18/chid_144/index.m3u8" },
+            { name: "الرشيد", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/ltyRjPK.png", url: "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8" },
+            { name: "الأولى العراقية", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/3Kv0t3X.png", url: "https://live.alawla.tv/hls/stream.m3u8" },
+            { name: "MBC العراق", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/D0LxiPE.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8" },
+            { name: "العراق المستقبل", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/Z7woTe5.png", url: "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8" },
+            { name: "كردستان TV", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/mjQptpc.png", url: "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8" },
+            { name: "زاكروس", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/9Mspf32.png", url: "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8" },
+            { name: "كردسات", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/UAbSwYA.png", url: "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8" },
+            { name: "UTV", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/9qFHjnu.png", url: "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8" },
+            { name: "العراقية الكردية", group: "🇮🇶 قنوات العراق", logo: "https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png", url: "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8" },
+            { name: "آفار", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/JazFBkW.jpeg", url: "https://avr.host247.net/live/AvarTv/playlist.m3u8" },
+            { name: "وار", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/rK0y02d.png", url: "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8" },
+            { name: "كرد", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/xPwzad9.png", url: "https://kurdchhls.wns.live/hls/stream.m3u8" },
+            { name: "ميكس كردي", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/WHeH5i7.png", url: "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8" },
+            { name: "عشتار", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/qzApokm.png", url: "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8" },
+            { name: "أموژغاري", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/sseqFsO.png", url: "https://app-live.org/live/3268334b/index.m3u8" },
+            { name: "فارموذا", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/x4KCQlH.png", url: "https://avr.host247.net/live/FarmodaTV/playlist.m3u8" },
+            { name: "مانو", group: "🇮🇶 قنوات العراق", logo: "https://i.imgur.com/voyoljW.png", url: "https://vmi747311.contaboserver.net/hls/livetv.m3u8" },
+
+            // 🎓 ثقافة وتعليم
+            { name: "الثقافية السعودية", group: "🎓 ثقافة وتعليم", logo: "https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8" },
+            { name: "عمان الثقافية", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/b38wNPK.png", url: "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8" },
+            { name: "الكويت عربي", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/jg3VAxO.png", url: "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8" },
+            { name: "تلفزيون الكويت 2", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/hB57mNh.png", url: "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8" },
+            { name: "ستوري", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/ZBV6xph.png", url: "https://136044159.r.cdnsun.net/storychannel.m3u8" },
+            { name: "الحوار", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/UjOxwdd.png", url: "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8" },
+            { name: "أكاديمية الطهاة", group: "🎓 ثقافة وتعليم", logo: "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png", url: "https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8" },
+            { name: "الأردن سياحة", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/gpeIoU9.png", url: "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8" },
+            { name: "الأردن مطبخ", group: "🎓 ثقافة وتعليم", logo: "https://i.imgur.com/B45qcQX.png", url: "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8" },
+
+            // 🎭 منوعات وترفيه
+            { name: "MBC 4", group: "🎭 منوعات وترفيه", logo: "https://i.imgur.com/BcXASJp.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8" },
+            { name: "MBC 5", group: "🎭 منوعات وترفيه", logo: "https://i.imgur.com/fRWaDyF.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8" },
+            { name: "MBC فارس", group: "🎭 منوعات وترفيه", logo: "https://i.imgur.com/4FXiyjn.png", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8" },
+            { name: "الشلال", group: "🎭 منوعات وترفيه", logo: "https://i.imgur.com/otAHLRo.png", url: "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8" },
+            { name: "القمر", group: "🎭 منوعات وترفيه", logo: "https://i.imgur.com/zkBT0C8.png", url: "https://streamer3.premio.link/alqamar/playlist.m3u8" },
+            { name: "بيغ تايم", group: "🎭 منوعات وترفيه", logo: "https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b", url: "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8" },
+
+            // 🌐 قنوات عالمية
+            { name: "CNN الدولية", group: "🌐 قنوات عالمية", logo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png", url: "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8" },
+            { name: "سكاي نيوز", group: "🌐 قنوات عالمية", logo: "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png", url: "https://dash4.antik.sk/live/test_skynews/playlist.m3u8" },
+            { name: "يورونيوز", group: "🌐 قنوات عالمية", logo: "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png", url: "https://dash4.antik.sk/live/test_euronews/playlist.m3u8" },
+            { name: "TRT World", group: "🌐 قنوات عالمية", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png", url: "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8" },
+            { name: "CGTN", group: "🌐 قنوات عالمية", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png", url: "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8" },
+            { name: "NHK اليابان", group: "🌐 قنوات عالمية", logo: "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png", url: "https://cdn.pishow.tv/ott/live/455/master.m3u8" },
+            { name: "NBC News", group: "🌐 قنوات عالمية", logo: "https://i.imgur.com/JZt2qh5.png", url: "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001" },
+            { name: "ABC News", group: "🌐 قنوات عالمية", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png", url: "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8" },
+            { name: "فوكس نيوز", group: "🌐 قنوات عالمية", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png", url: "https://tvsen6.aynaott.com/foxnews/index.m3u8" },
+            { name: "أريرانغ", group: "🌐 قنوات عالمية", logo: "https://i.imgur.com/Asu5pE9.png", url: "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8" }
+        ];
+
+        let channels = [...defaultChannels];
+        let currentFilter = 'all';
+        let searchQuery = '';
+        let currentChannelIndex = 0;
+        let hlsInstance = null;
+        let favorites = JSON.parse(localStorage.getItem('iptv_favorites') || '[]');
+
+        const video = document.getElementById('main-video');
+        const overlay = document.getElementById('video-overlay');
+        const overlaySpinner = document.getElementById('overlay-spinner');
+        const overlayText = document.getElementById('overlay-text');
+        const corsNotice = document.getElementById('cors-notice');
+        const channelsContainer = document.getElementById('channels-list');
+        const searchInput = document.getElementById('search-input');
+        const filterButtons = document.querySelectorAll('.filter-tab');
+        const toggleFavBtn = document.getElementById('toggle-favorite-btn');
+        const favIcon = document.getElementById('fav-icon');
+
+        function updateFavoritesBadge() {
+            document.getElementById('badge-fav').textContent = favorites.length;
+            document.getElementById('badge-all').textContent = channels.length;
+            document.getElementById('channel-counter').textContent = `${channels.length} قناة تلفزيونية احترافية مفتوحة`;
+        }
+
+        function isFavorite(name) {
+            return favorites.includes(name);
+        }
+
+        function toggleFavorite(name) {
+            if (favorites.includes(name)) {
+                favorites = favorites.filter(n => n !== name);
+            } else {
+                favorites.push(name);
+            }
+            localStorage.setItem('iptv_favorites', JSON.stringify(favorites));
+            updateFavoritesBadge();
+            updateFavIcon();
+            renderChannelsList();
+        }
+
+        function updateFavIcon() {
+            const ch = channels[currentChannelIndex];
+            if (ch && isFavorite(ch.name)) {
+                favIcon.setAttribute('fill', '#f59e0b');
+                favIcon.classList.add('text-amber-400');
+                favIcon.classList.remove('text-slate-500');
+            } else {
+                favIcon.setAttribute('fill', 'none');
+                favIcon.classList.remove('text-amber-400');
+                favIcon.classList.add('text-slate-500');
+            }
+        }
+
+        function playChannel(index) {
+            currentChannelIndex = index;
+            const ch = channels[index];
+            if (!ch) return;
+
+            document.getElementById('current-title').textContent = ch.name;
+            document.getElementById('current-category').textContent = ch.group;
+            document.getElementById('current-url').textContent = ch.url;
+            document.getElementById('current-logo').src = ch.logo || 'favicon.png';
+            document.getElementById('open-direct-btn').href = ch.url;
+
+            updateFavIcon();
+            renderChannelsList();
+
+            overlay.classList.remove('hidden');
+            overlaySpinner.classList.remove('hidden');
+            overlayText.textContent = `جاري الاتصال بالقناة: ${ch.name}...`;
+            corsNotice.classList.add('hidden');
+
+            if (Hls.isSupported()) {
+                if (hlsInstance) {
+                    hlsInstance.destroy();
+                }
+                hlsInstance = new Hls({
+                    enableWorker: true,
+                    lowLatencyMode: true,
+                    backBufferLength: 90
+                });
+                hlsInstance.loadSource(ch.url);
+                hlsInstance.attachMedia(video);
+                hlsInstance.on(Hls.Events.MANIFEST_PARSED, function () {
+                    overlay.classList.add('hidden');
+                    video.play().catch(e => console.log('Autoplay policy prevented audio play:', e));
+                });
+                hlsInstance.on(Hls.Events.ERROR, function (event, data) {
+                    if (data.fatal) {
+                        console.warn('HLS Fatal:', data);
+                        overlaySpinner.classList.add('hidden');
+                        overlayText.textContent = `تعذر استعراض البث داخل نافذة المتصفح الحالية.`;
+                        corsNotice.classList.remove('hidden');
+                    }
+                });
+            } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+                video.src = ch.url;
+                video.addEventListener('loadedmetadata', function () {
+                    overlay.classList.add('hidden');
+                    video.play();
+                });
+            } else {
+                overlayText.textContent = 'المتصفح لا يدعم بث HLS مباشرة.';
+            }
+        }
+
+        function renderChannelsList() {
+            channelsContainer.innerHTML = '';
+            const filtered = channels.map((ch, idx) => ({ ...ch, originalIndex: idx })).filter(ch => {
+                let matchesCategory = false;
+                if (currentFilter === 'all') {
+                    matchesCategory = true;
+                } else if (currentFilter === 'favorites') {
+                    matchesCategory = isFavorite(ch.name);
+                } else {
+                    matchesCategory = ch.group === currentFilter;
+                }
+
+                const matchesSearch = ch.name.toLowerCase().includes(searchQuery.toLowerCase()) || 
+                                      ch.group.toLowerCase().includes(searchQuery.toLowerCase());
+                return matchesCategory && matchesSearch;
+            });
+
+            document.getElementById('filtered-count').textContent = `${filtered.length} قناة`;
+
+            if (filtered.length === 0) {
+                channelsContainer.innerHTML = `
+                    <div class="text-center text-slate-500 text-xs py-16 flex flex-col items-center gap-2">
+                        <svg class="w-8 h-8 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span>لا توجد قنوات في هذا القسم حالياً</span>
+                    </div>`;
+                return;
+            }
+
+            filtered.forEach(ch => {
+                const isActive = ch.originalIndex === currentChannelIndex;
+                const isFav = isFavorite(ch.name);
+                const card = document.createElement('div');
+                card.className = `flex items-center justify-between p-2.5 rounded-2xl cursor-pointer transition border ${
+                    isActive 
+                    ? 'channel-active text-white shadow-lg' 
+                    : 'bg-[#0b0f19]/80 border-slate-800/80 hover:bg-slate-800/60 text-slate-300'
+                }`;
+
+                card.innerHTML = `
+                    <div class="flex items-center gap-3 overflow-hidden">
+                        <img src="${ch.logo || 'favicon.png'}" onerror="this.src='favicon.png'" class="w-10 h-10 object-contain bg-[#07090e] p-1.5 rounded-xl border border-slate-800 shrink-0 shadow-sm">
+                        <div class="truncate">
+                            <h4 class="text-sm font-bold truncate leading-tight ${isActive ? 'text-white' : 'text-slate-200'}">${ch.name}</h4>
+                            <span class="text-[11px] text-slate-400 block truncate mt-0.5">${ch.group}</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0 mr-2">
+                        <button class="fav-btn p-1 text-slate-500 hover:text-amber-400 transition" data-name="${ch.name}" title="إضافة للمفضلة">
+                            <svg class="w-4 h-4" ${isFav ? 'fill="#f59e0b" class="text-amber-400"' : 'fill="none"'} stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                            </svg>
+                        </button>
+                        ${isActive ? '<span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shadow-sm shadow-emerald-400/50"></span>' : ''}
+                    </div>
+                `;
+
+                card.addEventListener('click', (e) => {
+                    if (e.target.closest('.fav-btn')) return;
+                    playChannel(ch.originalIndex);
+                });
+
+                const favBtn = card.querySelector('.fav-btn');
+                favBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    toggleFavorite(ch.name);
+                });
+
+                channelsContainer.appendChild(card);
+            });
+        }
+
+        // تفاعل التصفية
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-indigo-600', 'text-white', 'shadow-indigo-500/20');
+                    b.classList.add('bg-slate-900/80', 'text-slate-300');
+                });
+                btn.classList.add('bg-indigo-600', 'text-white', 'shadow-indigo-500/20');
+                btn.classList.remove('bg-slate-900/80', 'text-slate-300');
+                currentFilter = btn.getAttribute('data-cat');
+                document.getElementById('current-list-title').textContent = btn.innerText.trim();
+                renderChannelsList();
+            });
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value.trim();
+            renderChannelsList();
+        });
+
+        toggleFavBtn.addEventListener('click', () => {
+            const ch = channels[currentChannelIndex];
+            if (ch) toggleFavorite(ch.name);
+        });
+
+        document.getElementById('reload-btn').addEventListener('click', () => {
+            playChannel(currentChannelIndex);
+        });
+
+        document.getElementById('copy-btn').addEventListener('click', () => {
+            const url = document.getElementById('current-url').textContent;
+            navigator.clipboard.writeText(url).then(() => {
+                const btn = document.getElementById('copy-btn');
+                const oldHTML = btn.innerHTML;
+                btn.innerHTML = '<span class="text-emerald-400 font-bold">تم النسخ ✓</span>';
+                setTimeout(() => btn.innerHTML = oldHTML, 2000);
+            });
+        });
+
+        // اختصارات لوحة المفاتيح
+        window.addEventListener('keydown', (e) => {
+            if (e.target === searchInput) return;
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                const next = (currentChannelIndex + 1) % channels.length;
+                playChannel(next);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                const prev = (currentChannelIndex - 1 + channels.length) % channels.length;
+                playChannel(prev);
+            } else if (e.key === ' ' || e.code === 'Space') {
+                e.preventDefault();
+                if (video.paused) video.play(); else video.pause();
+            } else if (e.key === 'f' || e.key === 'F') {
+                if (!document.fullscreenElement) {
+                    video.requestFullscreen().catch(() => {});
+                } else {
+                    document.exitFullscreen().catch(() => {});
+                }
+            }
+        });
+
+        function parseM3UString(text) {
+            const lines = text.split('\n');
+            const parsedChannels = [];
+            let currentGroup = 'قنوات اشتراكي';
+
+            for (let i = 0; i < lines.length; i++) {
+                const line = lines[i].trim();
+                if (line.includes('#genre#')) {
+                    currentGroup = line.replace(',#genre#', '').replace('#genre#', '').trim();
+                } else if (line.startsWith('#EXTINF:')) {
+                    const groupMatch = line.match(/group-title="([^"]*)"/);
+                    const logoMatch = line.match(/tvg-logo="([^"]*)"/);
+                    const group = groupMatch ? groupMatch[1] : currentGroup;
+                    const logo = logoMatch ? logoMatch[1] : '';
+                    const name = line.split(',').pop().trim();
+                    const url = lines[i + 1] ? lines[i + 1].trim() : '';
+                    if (url && !url.startsWith('#')) {
+                        parsedChannels.push({ name, group, logo, url });
+                    }
+                } else if (line.includes(',') && !line.startsWith('#')) {
+                    const parts = line.split(',');
+                    parsedChannels.push({ name: parts[0].trim(), group: currentGroup, logo: '', url: parts[1].trim() });
+                }
+            }
+            return parsedChannels;
+        }
+
+        // دعم قراءة ملفات M3U خارجية
+        document.getElementById('m3u-file-input').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                const parsedChannels = parseM3UString(evt.target.result);
+                if (parsedChannels.length > 0) {
+                    channels = parsedChannels;
+                    currentFilter = 'all';
+                    updateFavoritesBadge();
+                    playChannel(0);
+                    renderChannelsList();
+                } else {
+                    alert('لم يتم العثور على قنوات صالحة في الملف.');
+                }
+            };
+            reader.readAsText(file);
+        });
+
+        // إدارة نافذة الاشتراك (Subscription Modal)
+        const subModal = document.getElementById('sub-modal');
+        const openSubModalBtn = document.getElementById('open-sub-modal-btn');
+        const closeSubModalBtn = document.getElementById('close-sub-modal-btn');
+        const cancelSubBtn = document.getElementById('cancel-sub-btn');
+        const saveSubBtn = document.getElementById('save-sub-btn');
+
+        openSubModalBtn.addEventListener('click', () => subModal.classList.remove('hidden'));
+        closeSubModalBtn.addEventListener('click', () => subModal.classList.add('hidden'));
+        cancelSubBtn.addEventListener('click', () => subModal.classList.add('hidden'));
+
+        saveSubBtn.addEventListener('click', async () => {
+            const m3uUrl = document.getElementById('sub-m3u-url').value.trim();
+            const host = document.getElementById('xtream-host').value.trim();
+            const user = document.getElementById('xtream-user').value.trim();
+            const pass = document.getElementById('xtream-pass').value.trim();
+
+            let targetUrl = '';
+            if (m3uUrl) {
+                targetUrl = m3uUrl;
+            } else if (host && user && pass) {
+                const cleanHost = host.replace(/\/+$/, '');
+                targetUrl = `${cleanHost}/get.php?username=${encodeURIComponent(user)}&password=${encodeURIComponent(pass)}&type=m3u_plus&output=ts`;
+            } else {
+                alert('يرجى إدخال رابط M3U أو بيانات Xtream Codes كاملة.');
+                return;
+            }
+
+            saveSubBtn.textContent = 'جاري التحميل...';
+            try {
+                const res = await fetch(targetUrl);
+                if (!res.ok) throw new Error('فشل جلب القنوات من السيرفر');
+                const text = await res.text();
+                const parsed = parseM3UString(text);
+
+                if (parsed.length > 0) {
+                    channels = parsed;
+                    localStorage.setItem('saved_sub_url', targetUrl);
+                    subModal.classList.add('hidden');
+                    currentFilter = 'all';
+                    updateFavoritesBadge();
+                    playChannel(0);
+                    renderChannelsList();
+                    alert(`تم ربط الاشتراك بنجاح! تم تحميل ${parsed.length} قناة.`);
+                } else {
+                    alert('تم الاتصال ولكن لم يتم العثور على قنوات صالحة في الرد.');
+                }
+            } catch (err) {
+                alert('تعذر تحميل الرابط مباشرة عبر المتصفح بسبب حماية CORS للسيرفر. يفضل فتح الرابط في المتصفح وحفظ الملف بصيغة M3U ثم استيراده عبر زر "فتح ملف M3U".');
+            } finally {
+                saveSubBtn.textContent = 'تحميل القنوات والبدء';
+            }
+        });
+
+        // تهيئة البدء
+        updateFavoritesBadge();
+        playChannel(0);
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+
+# ==================== 👶 أطفال وكرتون ====================
+#EXTINF:-1 tvg-id="SpacetoonArabic.ae" tvg-name="سبيستون" tvg-logo="" group-title="👶 أطفال وكرتون",سبيستون
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae" tvg-name="كرتون نتورك" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" group-title="👶 أطفال وكرتون",كرتون نتورك
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonArabia.ae" tvg-name="نيكلوديون" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="👶 أطفال وكرتون",نيكلوديون
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="MBC3USA.us" tvg-name="MBC 3" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="👶 أطفال وكرتون",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="KoogiTV.eg" tvg-name="كوجي" tvg-logo="https://i.imgur.com/zojMTP9.png" group-title="👶 أطفال وكرتون",كوجي
+https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Sat7Kids.cy" tvg-name="سات 7 كيدز" tvg-logo="https://i.imgur.com/M0ik0i2.png" group-title="👶 أطفال وكرتون",سات 7 كيدز
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-name="أفارين" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="👶 أطفال وكرتون",أفارين
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-name="عمو يزيد" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="👶 أطفال وكرتون",عمو يزيد
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="AtfalMawahebTV.sa" tvg-name="أطفال ومواهب" tvg-logo="https://i.imgur.com/Y2BqP9m.png" group-title="👶 أطفال وكرتون",أطفال ومواهب
+https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="بيبي فيرست" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="👶 أطفال وكرتون",بيبي فيرست
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8

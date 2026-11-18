@@ -1,0 +1,24 @@
+🎬 أفلام,#genre#
+أفلام,https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+MBC بوليوود,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+روتانا سينما,https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا سينما مصر,https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا كلاسيك,https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
+أفلام أكشن,https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+أفلام إثارة,https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+ميكس هوليوود,https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+آي فيلم عربي,https://live.presstv.co.uk/hls/ifilmar.m3u8
+ذكريات,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+نايل دراما,http://185.9.2.18/chid_352/index.m3u8
+MBC 2,http://185.9.2.18/chid_375/index.m3u8
+📺 مسلسلات ودراما,#genre#
+MBC دراما,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+MBC+ دراما,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+MBC مصر دراما,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+MBC دراما أمريكا,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+روتانا دراما,https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا كوميدي,https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+باب الحارة,https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+مرايا,https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+الأردن دراما,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+الأردن كوميدي,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8

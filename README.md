@@ -30,6 +30,62 @@ permalink: /
 
 ------
 
+<h2>📺 القوائم العربية | Arabic Playlists</h2>
+
+<p>قوائم عربية مصنّفة حسب النوع، وكل رابط فيها تم اختباره قبل الإضافة: <strong>292 قناة</strong> في <strong>17 تصنيفًا</strong> (إخبارية، رياضية، أفلام، مسلسلات، أطفال، وثائقية، إسلامية، موسيقى، وقنوات حسب الدولة).</p>
+
+<table>
+  <colgroup>
+    <col style="width: 25%;">
+    <col style="width: 45%;">
+    <col style="width: 30%;">
+  </colgroup>
+  <tr>
+    <th>القائمة</th>
+    <th>الملف</th>
+    <th>المحتوى</th>
+  </tr>
+  <tr>
+    <td>كل القنوات</td>
+    <td><a href="./tv/arabic_all.m3u">tv/arabic_all.m3u</a> · <a href="./tv/arabic_all.txt">.txt</a></td>
+    <td>292 قناة بكل التصنيفات</td>
+  </tr>
+  <tr>
+    <td>عامة وإخبارية</td>
+    <td><a href="./tv/arabic_general.m3u">tv/arabic_general.m3u</a> · <a href="./tv/arabic_general.txt">.txt</a></td>
+    <td>إخبارية + اقتصاد + قنوات الدول + عالمية</td>
+  </tr>
+  <tr>
+    <td>رياضية</td>
+    <td><a href="./tv/sports.m3u">tv/sports.m3u</a> · <a href="./tv/sports.txt">.txt</a></td>
+    <td>الأردن، البحرين، العراق، الكويت، عمان، المغرب، beIN Xtra، FIFA+</td>
+  </tr>
+  <tr>
+    <td>وثائقية وثقافية</td>
+    <td><a href="./tv/documentary.m3u">tv/documentary.m3u</a> · <a href="./tv/documentary.txt">.txt</a></td>
+    <td>الجزيرة الوثائقية، الشرق، CGTN، RT، ناسا</td>
+  </tr>
+  <tr>
+    <td>أطفال</td>
+    <td><a href="./tv/kids.m3u">tv/kids.m3u</a> · <a href="./tv/kids.txt">.txt</a></td>
+    <td>سبيستون، كرتون نتورك، نيكلوديون، MBC 3، كوجي</td>
+  </tr>
+  <tr>
+    <td>أفلام ومسلسلات</td>
+    <td><a href="./tv/movies_drama.m3u">tv/movies_drama.m3u</a> · <a href="./tv/movies_drama.txt">.txt</a></td>
+    <td>MBC 2، روتانا سينما، روتانا دراما، نايل دراما</td>
+  </tr>
+  <tr>
+    <td>إسلامية</td>
+    <td><a href="./tv/islamic.m3u">tv/islamic.m3u</a> · <a href="./tv/islamic.txt">.txt</a></td>
+    <td>مكة، القرآن الكريم، السنة، إقرأ، الرسالة</td>
+  </tr>
+</table>
+
+<p>مشغّل المتصفح الجاهز: <a href="./web_player.html">web_player.html</a> — يعرض 291 قناة مع البحث والمفضلة.</p>
+
+------
+
 
 
 
