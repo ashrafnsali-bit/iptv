@@ -45,8 +45,9 @@ node tools/build_arabic_playlists.mjs
    node tools/build_arabic_playlists.mjs
    node tools/inject_player.mjs
    ```
-3. `local_overrides.json` و `arabic_catalog.local.json` مستبعدان من Git، فلا تُرفع بيانات الدخول إلى المستودع.
-4. للعودة إلى الفهرسة العامة: احذف `local_overrides.json` وشغّل `merge_local_overrides.mjs` مرة أخرى.
+3. في وضع الاشتراك تُولَّد نسخ محلية فقط: `tv/*.local.m3u` و `tv/*.local.txt` و `web_player.local.html`، وتُفتح هذه النسخة الأخيرة في المتصفح.
+4. `local_overrides.json` و `arabic_catalog.local.json` والنسخ `.local.*` مستبعدة من Git، فلا تُرفع بيانات الدخول إلى المستودع.
+5. للعودة إلى الفهرسة العامة: احذف `local_overrides.json` وشغّل `merge_local_overrides.mjs` ثم المولّدين مرة أخرى.
 
 > ملاحظة: القنوات التي تحتاج ترويسة `Referer` تُكتب في m3u بسطر `#EXTVLCOPT:http-referrer=...`،
 > ولا تُضمَّن في مشغّل المتصفح لأن المتصفح لا يسمح بتعيين هذه الترويسة.

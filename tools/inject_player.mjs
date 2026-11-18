@@ -10,7 +10,8 @@ const baseCatalog = path.join(here, 'arabic_catalog.json');
 const localCatalog = path.join(here, 'arabic_catalog.local.json');
 const htmlPath = path.join(root, 'web_player.html');
 
-const cat = JSON.parse(fs.readFileSync(fs.existsSync(localCatalog) ? localCatalog : baseCatalog, 'utf8'));
+const localMode = fs.existsSync(localCatalog);
+const cat = JSON.parse(fs.readFileSync(localMode ? localCatalog : baseCatalog, 'utf8'));
 
 const withHeaders = cat.channels.filter((c) => c.referrer || c.userAgent);
 console.log('skipped (headers):', withHeaders.map((c) => c.name).join(', ') || 'none');
@@ -37,6 +38,7 @@ for (let i = lines.length - 1; i >= 0; i--) {
   if (lines[i].trim().startsWith('{ name:')) { lines[i] = lines[i].replace(/,$/, ''); break; }
 }
 
+const target = localMode ? path.join(root, 'web_player.local.html') : htmlPath;
 const html = fs.readFileSync(htmlPath, 'utf8');
 const start = html.indexOf('        const defaultChannels = [');
 if (start < 0) throw new Error('anchor not found');
@@ -44,5 +46,5 @@ const endMarker = '\n        ];\n';
 const end = html.indexOf(endMarker, start);
 if (end < 0) throw new Error('end anchor not found');
 const out = html.slice(0, start) + '        const defaultChannels = [\n' + lines.join('\n') + '\n        ];\n' + html.slice(end + endMarker.length);
-fs.writeFileSync(htmlPath, out, 'utf8');
-console.log('injected', list.length, 'channels; file bytes', out.length);
+fs.writeFileSync(target, out, 'utf8');
+console.log(`injected ${list.length} channels -> ${path.basename(target)}; file bytes ${out.length}`);

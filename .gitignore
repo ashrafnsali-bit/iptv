@@ -10,3 +10,6 @@ tv/my_*.txt
 # قنوات/اشتراكات المستخدم الخاصة — لا تُرفع أبدًا
 tools/local_overrides.json
 tools/arabic_catalog.local.json
+tv/*.local.m3u
+tv/*.local.txt
+web_player.local.html

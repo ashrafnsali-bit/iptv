@@ -13,6 +13,9 @@
  *   kids              أطفال
  *   movies_drama      أفلام + مسلسلات
  *   islamic           إسلامية
+ *
+ * عند وجود tools/arabic_catalog.local.json تُكتب نسخ *.local.m3u / *.local.txt
+ * (مستبعدة من Git) بدل الملفات العامة، حمايةً لبيانات الاشتراك.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,7 +28,8 @@ const localCatalogPath = path.join(here, 'arabic_catalog.local.json');
 const tvDir = path.join(root, 'tv');
 
 // النسخة المدمجة (إن وُجدت) تحتوي قنوات الاشتراك الخاصة؛ لا تُرفع إلى Git.
-const catalogPath = fs.existsSync(localCatalogPath) ? localCatalogPath : baseCatalogPath;
+const localMode = fs.existsSync(localCatalogPath);
+const catalogPath = localMode ? localCatalogPath : baseCatalogPath;
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 const groups = catalog.groups;
 
@@ -91,11 +95,13 @@ function toTxt(channels) {
 }
 
 function write(name, channels) {
-  fs.writeFileSync(path.join(tvDir, `${name}.m3u`), toM3u(channels, name), 'utf8');
-  fs.writeFileSync(path.join(tvDir, `${name}.txt`), toTxt(channels), 'utf8');
+  // في وضع الاشتراك المحلي نكتب نسخًا مستبعدة من Git حتى لا تُرَفَع بيانات الدخول.
+  const suffix = localMode ? '.local' : '';
+  fs.writeFileSync(path.join(tvDir, `${name}${suffix}.m3u`), toM3u(channels, name), 'utf8');
+  fs.writeFileSync(path.join(tvDir, `${name}${suffix}.txt`), toTxt(channels), 'utf8');
   const perGroup = {};
   for (const ch of channels) perGroup[ch.group] = (perGroup[ch.group] || 0) + 1;
-  console.log(`${name}: ${channels.length} قناة (${Object.keys(perGroup).length} تصنيف)`);
+  console.log(`${name}${suffix}: ${channels.length} قناة (${Object.keys(perGroup).length} تصنيف)`);
 }
 
 fs.mkdirSync(tvDir, { recursive: true });
