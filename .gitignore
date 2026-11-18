@@ -6,3 +6,7 @@
 .env
 tv/my_*.m3u
 tv/my_*.txt
+
+# قنوات/اشتراكات المستخدم الخاصة — لا تُرفع أبدًا
+tools/local_overrides.json
+tools/arabic_catalog.local.json

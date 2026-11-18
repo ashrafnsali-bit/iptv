@@ -1,0 +1,18 @@
+{
+  "channels": [
+    {
+      "name": "stc tv سبورتس 1 🔐",
+      "group": "⚽ قنوات رياضية",
+      "logo": "",
+      "tvgId": "STCTvSports1.local",
+      "url": "http://SERVER:PORT/live/USERNAME/PASSWORD/STREAM_ID.m3u8"
+    },
+    {
+      "name": "ثمانية 1 ⚽",
+      "group": "⚽ قنوات رياضية",
+      "logo": "",
+      "tvgId": "Thmanyah1.local",
+      "url": "http://SERVER:PORT/live/USERNAME/PASSWORD/STREAM_ID.m3u8"
+    }
+  ]
+}

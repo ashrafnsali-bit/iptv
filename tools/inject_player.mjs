@@ -1,0 +1,48 @@
+#!/usr/bin/env node
+/** يحدّث مصفوفة defaultChannels المضمّنة في web_player.html من الفهرسة (أو النسخة المدمجة المحلية). */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, '..');
+const baseCatalog = path.join(here, 'arabic_catalog.json');
+const localCatalog = path.join(here, 'arabic_catalog.local.json');
+const htmlPath = path.join(root, 'web_player.html');
+
+const cat = JSON.parse(fs.readFileSync(fs.existsSync(localCatalog) ? localCatalog : baseCatalog, 'utf8'));
+
+const withHeaders = cat.channels.filter((c) => c.referrer || c.userAgent);
+console.log('skipped (headers):', withHeaders.map((c) => c.name).join(', ') || 'none');
+
+const order = new Map(cat.groups.map((g, i) => [g, i]));
+const list = cat.channels
+  .filter((c) => !c.referrer && !c.userAgent)
+  .sort((a, b) => (order.get(a.group) ?? 99) - (order.get(b.group) ?? 99));
+
+const esc = (s) => String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+const lines = [];
+let current = null;
+for (const ch of list) {
+  if (ch.group !== current) {
+    current = ch.group;
+    if (lines.length) lines.push('');
+    lines.push(`            // ${current}`);
+  }
+  lines.push(
+    `            { name: "${esc(ch.name)}", group: "${esc(ch.group)}", logo: "${esc(ch.logo || '')}", url: "${esc(ch.url)}" },`,
+  );
+}
+for (let i = lines.length - 1; i >= 0; i--) {
+  if (lines[i].trim().startsWith('{ name:')) { lines[i] = lines[i].replace(/,$/, ''); break; }
+}
+
+const html = fs.readFileSync(htmlPath, 'utf8');
+const start = html.indexOf('        const defaultChannels = [');
+if (start < 0) throw new Error('anchor not found');
+const endMarker = '\n        ];\n';
+const end = html.indexOf(endMarker, start);
+if (end < 0) throw new Error('end anchor not found');
+const out = html.slice(0, start) + '        const defaultChannels = [\n' + lines.join('\n') + '\n        ];\n' + html.slice(end + endMarker.length);
+fs.writeFileSync(htmlPath, out, 'utf8');
+console.log('injected', list.length, 'channels; file bytes', out.length);

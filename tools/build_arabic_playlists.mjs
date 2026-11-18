@@ -20,9 +20,12 @@ import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
-const catalogPath = path.join(here, 'arabic_catalog.json');
+const baseCatalogPath = path.join(here, 'arabic_catalog.json');
+const localCatalogPath = path.join(here, 'arabic_catalog.local.json');
 const tvDir = path.join(root, 'tv');
 
+// النسخة المدمجة (إن وُجدت) تحتوي قنوات الاشتراك الخاصة؛ لا تُرفع إلى Git.
+const catalogPath = fs.existsSync(localCatalogPath) ? localCatalogPath : baseCatalogPath;
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 const groups = catalog.groups;
 
