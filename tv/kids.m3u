@@ -21,3 +21,5 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="بيبي فيرست" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="👶 أطفال وكرتون",بيبي فيرست
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="ZarokTVSorani.krd" tvg-name="زرۆك تي في (سوراني)" tvg-logo="" group-title="👶 أطفال وكرتون",زرۆك تي في (سوراني)
+https://zindisorani.zaroktv.com.tr/hls/stream.m3u8

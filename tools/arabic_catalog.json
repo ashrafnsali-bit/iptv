@@ -2227,6 +2227,160 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nasa-tv-us.png",
       "group": "🌍 وثائقية وعلوم",
       "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8"
+    },
+    {
+      "name": "أفغانستان إنترناشيونال",
+      "tvgId": "AfghanistanInternational.uk",
+      "logo": "https://i.imgur.com/r8MmFRX.png",
+      "group": "🌐 قنوات عالمية",
+      "url": "https://hls.afintl.com/hls/stream.m3u8"
+    },
+    {
+      "name": "الجزيرة مباشر 2",
+      "tvgId": "AlJazeeraMubasher2.qa",
+      "logo": "https://i.imgur.com/nJmi6G6.png",
+      "group": "📰 قنوات إخبارية",
+      "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8"
+    },
+    {
+      "name": "المسيرة مباشر ⚠️",
+      "tvgId": "AlMasirahMubasher.ye",
+      "logo": "https://i.imgur.com/0xHb3XM.jpg",
+      "group": "📰 قنوات إخبارية",
+      "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8"
+    },
+    {
+      "name": "الشرقية من قبل",
+      "tvgId": "AlSharqiyaMinKabla.ae",
+      "logo": "https://i.imgur.com/m4qheI4.png",
+      "group": "🎭 منوعات وترفيه",
+      "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8"
+    },
+    {
+      "name": "قناة الإيمان لبنان ⚠️",
+      "tvgId": "AlImanTV.lb",
+      "logo": "https://i.imgur.com/4WKQppG.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8"
+    },
+    {
+      "name": "هالا لندن",
+      "tvgId": "HalaLondon.uk",
+      "logo": "https://i.imgur.com/bM4VZDH.png",
+      "group": "🎭 منوعات وترفيه",
+      "url": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8"
+    },
+    {
+      "name": "قناة مهدويون 🔒",
+      "tvgId": "MahdawiounTV.iq",
+      "logo": "https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8"
+    },
+    {
+      "name": "MTA 2 أوروبا",
+      "tvgId": "MTA2Europe.uk",
+      "logo": "https://i.imgur.com/aVts0sz.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8"
+    },
+    {
+      "name": "MTA 6 آسيا",
+      "tvgId": "MTA6Asia.uk",
+      "logo": "https://i.imgur.com/nhCNPJI.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8"
+    },
+    {
+      "name": "MTA 7 آسيا",
+      "tvgId": "MTA7Asia.uk",
+      "logo": "https://i.imgur.com/3Nl8Tpu.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8"
+    },
+    {
+      "name": "شبكة المسلمين",
+      "tvgId": "MuslimNetworkTV.us",
+      "logo": "",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://afghantv.app/hls2/muslimnetwork/index.m3u8"
+    },
+    {
+      "name": "أخبار العالم العربية",
+      "tvgId": "NewsoftheWorld.us",
+      "logo": "https://i.imgur.com/MfyRQCs.png",
+      "group": "🌐 قنوات عالمية",
+      "url": "https://live.nowtelly.com/now_arabic/live/playlist.m3u8"
+    },
+    {
+      "name": "فلسطين تي في (إيران)",
+      "tvgId": "Palestinetv.ir",
+      "logo": "https://i.ibb.co/svrZNZTX/Palestine.png",
+      "group": "🌐 قنوات عالمية",
+      "url": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8"
+    },
+    {
+      "name": "الإمام الحسين 5 ⚠️",
+      "tvgId": "ImamHusseinTV5.iq",
+      "logo": "https://i.imgur.com/Oq2Ve7C.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "http://live.al-zahratv.com/live/playlist.m3u8"
+    },
+    {
+      "name": "المرجعيات الإنجليزية",
+      "tvgId": "MarjaeyatTVEnglish.iq",
+      "logo": "https://i.imgur.com/Dvf61Jp.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8"
+    },
+    {
+      "name": "المرجعيات الفارسية ⚠️",
+      "tvgId": "MarjaeyatTVPersian.iq",
+      "logo": "https://i.imgur.com/fCj05f0.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8"
+    },
+    {
+      "name": "الإمام الحسين 4",
+      "tvgId": "ImamHusseinTV4.iq",
+      "logo": "https://i.imgur.com/0UYcylY.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "http://ur.imamhossaintv.com/live/ih4.m3u8"
+    },
+    {
+      "name": "الإمام الحسين 6",
+      "tvgId": "ImamHusseinTV6.iq",
+      "logo": "https://i.imgur.com/lqhU0PY.png",
+      "group": "🕌 قنوات إسلامية",
+      "url": "http://live.imamhossaintv.com/live/ih6.m3u8"
+    },
+    {
+      "name": "بيس تي في الصينية",
+      "tvgId": "PeaceTVChinese.ae",
+      "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8"
+    },
+    {
+      "name": "بيس تي في البنغالية",
+      "tvgId": "PeaceTVBangla.ae",
+      "logo": "",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8"
+    },
+    {
+      "name": "القناة 9",
+      "tvgId": "AlQanat9.iq",
+      "logo": "",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8"
+    },
+    {
+      "name": "زرۆك تي في (سوراني)",
+      "tvgId": "ZarokTVSorani.krd",
+      "logo": "",
+      "group": "👶 أطفال وكرتون",
+      "url": "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8"
     }
   ]
 }

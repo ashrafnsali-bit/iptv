@@ -60,6 +60,8 @@ AL24 الجزائر,https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/p
 الوفاق,http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 Red TV,https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 الجزيرة الإنجليزية,https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+الجزيرة مباشر 2,https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
+المسيرة مباشر ⚠️,https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 📈 اقتصاد وأعمال,#genre#
 العربية أسواق,https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 CNBC عربية,https://cnbc-live.akamaized.net/cnbc/master.m3u8
@@ -137,6 +139,7 @@ MBC 3,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a4
 عمو يزيد,http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 أطفال ومواهب,https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 بيبي فيرست,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+زرۆك تي في (سوراني),https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
 🌍 وثائقية وعلوم,#genre#
 الجزيرة الوثائقية,https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8
 الشرق الوثائقية,https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
@@ -184,6 +187,20 @@ MTA 1,https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8
 الصراط,https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 الولاية,https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 حبيب,https://ncdn.telewebion.ir/habib/live/playlist.m3u8
+قناة الإيمان لبنان ⚠️,https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
+قناة مهدويون 🔒,https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
+MTA 2 أوروبا,https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8
+MTA 6 آسيا,https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
+MTA 7 آسيا,https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
+شبكة المسلمين,https://afghantv.app/hls2/muslimnetwork/index.m3u8
+الإمام الحسين 5 ⚠️,http://live.al-zahratv.com/live/playlist.m3u8
+المرجعيات الإنجليزية,https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
+المرجعيات الفارسية ⚠️,https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
+الإمام الحسين 4,http://ur.imamhossaintv.com/live/ih4.m3u8
+الإمام الحسين 6,http://live.imamhossaintv.com/live/ih6.m3u8
+بيس تي في الصينية,https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
+بيس تي في البنغالية,https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+القناة 9,https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8
 🎵 موسيقى وطرب,#genre#
 MBC مود,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
 MBC لاود,https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8
@@ -319,6 +336,8 @@ MBC فارس,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee
 الشلال,https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 القمر,https://streamer3.premio.link/alqamar/playlist.m3u8
 بيغ تايم,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+الشرقية من قبل,https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+هالا لندن,https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 🌐 قنوات عالمية,#genre#
 CNN الدولية,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 سكاي نيوز,https://dash4.antik.sk/live/test_skynews/playlist.m3u8
@@ -330,3 +349,6 @@ NBC News,https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ad
 ABC News,https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
 فوكس نيوز,https://tvsen6.aynaott.com/foxnews/index.m3u8
 أريرانغ,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+أفغانستان إنترناشيونال,https://hls.afintl.com/hls/stream.m3u8
+أخبار العالم العربية,https://live.nowtelly.com/now_arabic/live/playlist.m3u8
+فلسطين تي في (إيران),https://ncdn.telewebion.ir/palestine/live/playlist.m3u8

@@ -124,6 +124,10 @@ http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="الجزيرة الإنجليزية" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/al-jazeera-english-qa.png" group-title="📰 قنوات إخبارية",الجزيرة الإنجليزية
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasher2.qa" tvg-name="الجزيرة مباشر 2" tvg-logo="https://i.imgur.com/nJmi6G6.png" group-title="📰 قنوات إخبارية",الجزيرة مباشر 2
+https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
+#EXTINF:-1 tvg-id="AlMasirahMubasher.ye" tvg-name="المسيرة مباشر ⚠️" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="📰 قنوات إخبارية",المسيرة مباشر ⚠️
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 
 # ==================== 📈 اقتصاد وأعمال ====================
 #EXTINF:-1 tvg-id="AlArabiyaBusiness.ae" tvg-name="العربية أسواق" tvg-logo="https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png" group-title="📈 اقتصاد وأعمال",العربية أسواق
@@ -336,3 +340,9 @@ https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u
 https://tvsen6.aynaott.com/foxnews/index.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="أريرانغ" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="🌐 قنوات عالمية",أريرانغ
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AfghanistanInternational.uk" tvg-name="أفغانستان إنترناشيونال" tvg-logo="https://i.imgur.com/r8MmFRX.png" group-title="🌐 قنوات عالمية",أفغانستان إنترناشيونال
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="أخبار العالم العربية" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="🌐 قنوات عالمية",أخبار العالم العربية
+https://live.nowtelly.com/now_arabic/live/playlist.m3u8
+#EXTINF:-1 tvg-id="Palestinetv.ir" tvg-name="فلسطين تي في (إيران)" tvg-logo="https://i.ibb.co/svrZNZTX/Palestine.png" group-title="🌐 قنوات عالمية",فلسطين تي في (إيران)
+https://ncdn.telewebion.ir/palestine/live/playlist.m3u8
