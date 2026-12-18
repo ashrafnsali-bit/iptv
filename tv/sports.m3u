@@ -1,0 +1,77 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+
+# ==================== ⚽ قنوات رياضية ====================
+#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="البحرين الرياضية 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="⚽ قنوات رياضية",البحرين الرياضية 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-name="البحرين الرياضية 2" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="⚽ قنوات رياضية",البحرين الرياضية 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaSport.iq" tvg-name="العراقية الرياضية" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="⚽ قنوات رياضية",العراقية الرياضية
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-id="JordanSport.jo" tvg-name="الأردن الرياضية" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="⚽ قنوات رياضية",الأردن الرياضية
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 tvg-id="KTVSportPlus.kw" tvg-name="الكويت الرياضية" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-title="⚽ قنوات رياضية",الكويت الرياضية
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="Arryadia.ma" tvg-name="الرياضية المغربية" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="⚽ قنوات رياضية",الرياضية المغربية
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 tvg-id="OmanSportsTV.om" tvg-name="عمان الرياضية" tvg-logo="https://i.imgur.com/1omi7p8.png" group-title="⚽ قنوات رياضية",عمان الرياضية
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXtra.qa" tvg-name="beIN سبورتس إكسترا" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-xtra-qa.png" group-title="⚽ قنوات رياضية",beIN سبورتس إكسترا
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.int" tvg-name="FIFA+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fifa-plus-us.png" group-title="⚽ قنوات رياضية",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="ريد بُل TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/red-bull-tv-at.png" group-title="⚽ قنوات رياضية",ريد بُل TV
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-name="Trace سبورت ستارز" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-sport-stars-fr.png" group-title="⚽ قنوات رياضية",Trace سبورت ستارز
+https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8
+#EXTINF:-1 tvg-id="DAZNCombat.us" tvg-name="DAZN كومبات" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/dazn-combat-us.png" group-title="⚽ قنوات رياضية",DAZN كومبات
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 tvg-id="EurovisionSport.int" tvg-name="يوروفيجن سبورت" tvg-logo="" group-title="⚽ قنوات رياضية",يوروفيجن سبورت
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es" tvg-name="ريال مدريد TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="⚽ قنوات رياضية",ريال مدريد TV
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-name="CBS سبورتس HQ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-sports-hq-us.png" group-title="⚽ قنوات رياضية",CBS سبورتس HQ
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 tvg-id="CBSSportsGolazo.us" tvg-name="CBS جولازو" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-sports-golazo-network-us.png" group-title="⚽ قنوات رياضية",CBS جولازو
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-id="ESPN8.us" tvg-name="ESPN 8" tvg-logo="" group-title="⚽ قنوات رياضية",ESPN 8
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-name="فوكس سبورتس نيوز" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox-sports-news-au.png" group-title="⚽ قنوات رياضية",فوكس سبورتس نيوز
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="سبورتس غريد" tvg-logo="" group-title="⚽ قنوات رياضية",سبورتس غريد
+https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Stadium.us" tvg-name="ستاديوم" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/stadium-us.png" group-title="⚽ قنوات رياضية",ستاديوم
+https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TYC سبورتس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="⚽ قنوات رياضية",TYC سبورتس
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="AlKass1.qa" tvg-name="الكأس 1 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/alkass-one-qa.png" group-title="⚽ قنوات رياضية",الكأس 1 🔒
+https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
+#EXTINF:-1 tvg-id="AlKass2.qa" tvg-name="الكأس 2 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/alkass-two-qa.png" group-title="⚽ قنوات رياضية",الكأس 2 🔒
+https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8
+#EXTINF:-1 tvg-id="AlKass3.qa" tvg-name="الكأس 3 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/alkass-three-qa.png" group-title="⚽ قنوات رياضية",الكأس 3 🔒
+https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8
+#EXTINF:-1 tvg-id="AlKass4.qa" tvg-name="الكأس 4 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/alkass-four-qa.png" group-title="⚽ قنوات رياضية",الكأس 4 🔒
+https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8
+#EXTINF:-1 tvg-id="SharjahSports.ae" tvg-name="الشارقة الرياضية 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/sharjah-sports-ae.png" group-title="⚽ قنوات رياضية",الشارقة الرياضية 🔒
+https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AbuDhabiSports1.ae" tvg-name="أبوظبي الرياضية 1 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/abu-dhabi-sports-1-ae.png" group-title="⚽ قنوات رياضية",أبوظبي الرياضية 1 🔒
+https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_1/abudhabi_sports_1_hls_nd/index.m3u8
+#EXTINF:-1 tvg-id="AbuDhabiSports2.ae" tvg-name="أبوظبي الرياضية 2 🔒" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/abu-dhabi-sports-2-ae.png" group-title="⚽ قنوات رياضية",أبوظبي الرياضية 2 🔒
+https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_2/abudhabi_sports_2_hls_nd/index.m3u8
+#EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-name="دبي الرياضية 1 ⚠️" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/dubai-sports-1-ae.png" group-title="⚽ قنوات رياضية",دبي الرياضية 1 ⚠️
+https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="DubaiSports2.ae" tvg-name="دبي الرياضية 2 ⚠️" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/dubai-sports-2-ae.png" group-title="⚽ قنوات رياضية",دبي الرياضية 2 ⚠️
+https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="DubaiSports3.ae" tvg-name="دبي الرياضية 3 ⚠️" tvg-logo="" group-title="⚽ قنوات رياضية",دبي الرياضية 3 ⚠️
+https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="DubaiRacing.ae" tvg-name="دبي ريسينغ ⚠️" tvg-logo="" group-title="⚽ قنوات رياضية",دبي ريسينغ ⚠️
+https://dmisdracta.cdn.mgmlcdn.com/events/smil:events.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-name="دبي ريسينغ 2 ⚠️" tvg-logo="" group-title="⚽ قنوات رياضية",دبي ريسينغ 2 ⚠️
+https://dmithrvllta.cdn.mgmlcdn.com/dubairacing/smil:dubairacing.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVSport.kw" tvg-name="الكويت الرياضية (الرئيسية) ⚠️" tvg-logo="" group-title="⚽ قنوات رياضية",الكويت الرياضية (الرئيسية) ⚠️
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="LibyaSportTV1.ly" tvg-name="الرياضية الليبية 🔒" tvg-logo="" group-title="⚽ قنوات رياضية",الرياضية الليبية 🔒
+https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/libyasport1hd/playlist.m3u8
+#EXTINF:-1 tvg-id="Prime.sy" tvg-name="برايم سبورت سوريا" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="⚽ قنوات رياضية",برايم سبورت سوريا
+https://cdn.bestream.io/prime/prime.m3u8
+#EXTINF:-1 tvg-id="NRTSport.iq" tvg-name="NRT الرياضية" tvg-logo="" group-title="⚽ قنوات رياضية",NRT الرياضية
+https://andam.uk/ytlive/nrtsport/index.m3u8

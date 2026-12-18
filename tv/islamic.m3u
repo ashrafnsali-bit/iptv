@@ -1,0 +1,108 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+
+# ==================== 🕌 قنوات إسلامية ====================
+#EXTINF:-1 tvg-id="MakkahTV.sa" tvg-name="قناة مكة" tvg-logo="https://i.ibb.co/r2k71w5N/download.png" group-title="🕌 قنوات إسلامية",قناة مكة
+https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="القرآن الكريم" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" group-title="🕌 قنوات إسلامية",القرآن الكريم
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="السنة النبوية" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="🕌 قنوات إسلامية",السنة النبوية
+http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+#EXTINF:-1 tvg-id="AlResalah.sa" tvg-name="الرسالة" tvg-logo="https://i.imgur.com/7o4HgrP.png" group-title="🕌 قنوات إسلامية",الرسالة
+#EXTVLCOPT:http-referrer=https://www.rotana.net/
+https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaArabic.sa" tvg-name="اقرأ" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="🕌 قنوات إسلامية",اقرأ
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaQuran.sa" tvg-name="اقرأ قرآن" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="🕌 قنوات إسلامية",اقرأ قرآن
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaAfricaEurope.sa" tvg-name="اقرأ أفريقيا وأوروبا" tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="🕌 قنوات إسلامية",اقرأ أفريقيا وأوروبا
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+#EXTINF:-1 tvg-id="AlMaarefTV.qa" tvg-name="المعارف" tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="🕌 قنوات إسلامية",المعارف
+https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
+#EXTINF:-1 tvg-id="QatarTVTheHolyQuran.qa" tvg-name="قطر القرآن الكريم" tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" group-title="🕌 قنوات إسلامية",قطر القرآن الكريم
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+#EXTINF:-1 tvg-id="BahrainQuran.bh" tvg-name="البحرين القرآن" tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="🕌 قنوات إسلامية",البحرين القرآن
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+#EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="الشارقة القرآن" tvg-logo="https://i.imgur.com/MxZlOvc.png" group-title="🕌 قنوات إسلامية",الشارقة القرآن
+https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-name="الساحات" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="🕌 قنوات إسلامية",الساحات
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+#EXTINF:-1 tvg-id="AlistiqamaTV.om" tvg-name="الاستقامة" tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="🕌 قنوات إسلامية",الاستقامة
+https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
+#EXTINF:-1 tvg-id="HudaTV.eg" tvg-name="الهدى" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="🕌 قنوات إسلامية",الهدى
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+#EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-name="بيس تي في" tvg-logo="https://i.imgur.com/rjgCM2B.png" group-title="🕌 قنوات إسلامية",بيس تي في
+https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
+#EXTINF:-1 tvg-id="PeaceTVUrdu.ae" tvg-name="بيس تي في أردو" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg" group-title="🕌 قنوات إسلامية",بيس تي في أردو
+https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
+#EXTINF:-1 tvg-id="NourTV.ae" tvg-name="نور" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg" group-title="🕌 قنوات إسلامية",نور
+https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
+#EXTINF:-1 tvg-id="AlAimmaTV.iq" tvg-name="الأئمة" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="🕌 قنوات إسلامية",الأئمة
+https://alaimma.tv/live/index.m3u8
+#EXTINF:-1 tvg-id="AlJawadainTV.iq" tvg-name="الجوادين" tvg-logo="https://i.imgur.com/Eo3UYCK.png" group-title="🕌 قنوات إسلامية",الجوادين
+https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlabbassiaTV.iq" tvg-name="العباسية" tvg-logo="https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png" group-title="🕌 قنوات إسلامية",العباسية
+https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq" tvg-name="بيت العباس" tvg-logo="https://i.imgur.com/s8PfUQy.png" group-title="🕌 قنوات إسلامية",بيت العباس
+https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-name="الإمام الحسين 1" tvg-logo="https://i.imgur.com/pDdUvz7.png" group-title="🕌 قنوات إسلامية",الإمام الحسين 1
+http://fa.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="الإمام الحسين 2" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="🕌 قنوات إسلامية",الإمام الحسين 2
+http://ar.imamhossaintv.com/live/ih2.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-name="الإمام الحسين 3" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="🕌 قنوات إسلامية",الإمام الحسين 3
+http://en.imamhossaintv.com/live/ih3.m3u8
+#EXTINF:-1 tvg-id="Alquran.iq" tvg-name="القرآن" tvg-logo="https://i.imgur.com/lqVwrAF.png" group-title="🕌 قنوات إسلامية",القرآن
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:-1 tvg-id="AlerthAlnabawiChannel.jo" tvg-name="الإرث النبوي" tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="🕌 قنوات إسلامية",الإرث النبوي
+http://82.212.74.2:8000/live/7307.m3u8
+#EXTINF:-1 tvg-id="KTVEthraa.kw" tvg-name="الكويت إثراء" tvg-logo="https://i.imgur.com/hqEbc49.png" group-title="🕌 قنوات إسلامية",الكويت إثراء
+https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVAlQurain.kw" tvg-name="الكويت القرين" tvg-logo="https://i.imgur.com/naVEZtj.png" group-title="🕌 قنوات إسلامية",الكويت القرين
+https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-name="الثقلين" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="🕌 قنوات إسلامية",الثقلين
+http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
+#EXTINF:-1 tvg-id="MTA3AlArabia.uk" tvg-name="MTA3 العربية" tvg-logo="https://i.imgur.com/m3PEldJ.png" group-title="🕌 قنوات إسلامية",MTA3 العربية
+https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA 1" tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="🕌 قنوات إسلامية",MTA 1
+https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8
+#EXTINF:-1 tvg-id="TakbeerTV.uk" tvg-name="تكبير" tvg-logo="https://i.imgur.com/Cvnps2J.jpg" group-title="🕌 قنوات إسلامية",تكبير
+https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SafeerTV.uk" tvg-name="سفير" tvg-logo="https://image.roku.com/developer_channels/prod/8389e15af8fe49ac7c36d201c24ebf62fbe5b22897c2879ca26ae936e0ed308d.png" group-title="🕌 قنوات إسلامية",سفير
+https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw" tvg-name="قناة 14 الوثائقية" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-title="🕌 قنوات إسلامية",قناة 14 الوثائقية
+https://ch14.tv/live/ch4teendoc/playlist.m3u8
+#EXTINF:-1 tvg-id="AssiratTV.ir" tvg-name="الصراط" tvg-logo="https://i.imgur.com/ps4Gtj0.png" group-title="🕌 قنوات إسلامية",الصراط
+https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
+#EXTINF:-1 tvg-id="AlWilayah.ir" tvg-name="الولاية" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="🕌 قنوات إسلامية",الولاية
+https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
+#EXTINF:-1 tvg-id="HabibTV.ir" tvg-name="حبيب" tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" group-title="🕌 قنوات إسلامية",حبيب
+https://ncdn.telewebion.ir/habib/live/playlist.m3u8
+#EXTINF:-1 tvg-id="AlImanTV.lb" tvg-name="قناة الإيمان لبنان ⚠️" tvg-logo="https://i.imgur.com/4WKQppG.png" group-title="🕌 قنوات إسلامية",قناة الإيمان لبنان ⚠️
+https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MahdawiounTV.iq" tvg-name="قناة مهدويون 🔒" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png" group-title="🕌 قنوات إسلامية",قناة مهدويون 🔒
+https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
+#EXTINF:-1 tvg-id="MTA2Europe.uk" tvg-name="MTA 2 أوروبا" tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="🕌 قنوات إسلامية",MTA 2 أوروبا
+https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8
+#EXTINF:-1 tvg-id="MTA6Asia.uk" tvg-name="MTA 6 آسيا" tvg-logo="https://i.imgur.com/nhCNPJI.png" group-title="🕌 قنوات إسلامية",MTA 6 آسيا
+https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
+#EXTINF:-1 tvg-id="MTA7Asia.uk" tvg-name="MTA 7 آسيا" tvg-logo="https://i.imgur.com/3Nl8Tpu.png" group-title="🕌 قنوات إسلامية",MTA 7 آسيا
+https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
+#EXTINF:-1 tvg-id="MuslimNetworkTV.us" tvg-name="شبكة المسلمين" tvg-logo="" group-title="🕌 قنوات إسلامية",شبكة المسلمين
+https://afghantv.app/hls2/muslimnetwork/index.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV5.iq" tvg-name="الإمام الحسين 5 ⚠️" tvg-logo="https://i.imgur.com/Oq2Ve7C.png" group-title="🕌 قنوات إسلامية",الإمام الحسين 5 ⚠️
+http://live.al-zahratv.com/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVEnglish.iq" tvg-name="المرجعيات الإنجليزية" tvg-logo="https://i.imgur.com/Dvf61Jp.png" group-title="🕌 قنوات إسلامية",المرجعيات الإنجليزية
+https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVPersian.iq" tvg-name="المرجعيات الفارسية ⚠️" tvg-logo="https://i.imgur.com/fCj05f0.png" group-title="🕌 قنوات إسلامية",المرجعيات الفارسية ⚠️
+https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV4.iq" tvg-name="الإمام الحسين 4" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="🕌 قنوات إسلامية",الإمام الحسين 4
+http://ur.imamhossaintv.com/live/ih4.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV6.iq" tvg-name="الإمام الحسين 6" tvg-logo="https://i.imgur.com/lqhU0PY.png" group-title="🕌 قنوات إسلامية",الإمام الحسين 6
+http://live.imamhossaintv.com/live/ih6.m3u8
+#EXTINF:-1 tvg-id="PeaceTVChinese.ae" tvg-name="بيس تي في الصينية" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg" group-title="🕌 قنوات إسلامية",بيس تي في الصينية
+https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
+#EXTINF:-1 tvg-id="PeaceTVBangla.ae" tvg-name="بيس تي في البنغالية" tvg-logo="" group-title="🕌 قنوات إسلامية",بيس تي في البنغالية
+https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+#EXTINF:-1 tvg-id="AlQanat9.iq" tvg-name="القناة 9" tvg-logo="" group-title="🕌 قنوات إسلامية",القناة 9
+https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq" tvg-name="المرجعيات العربية" tvg-logo="" group-title="🕌 قنوات إسلامية",المرجعيات العربية
+https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8

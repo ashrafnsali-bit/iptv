@@ -1,0 +1,19 @@
+🌍 وثائقية وعلوم,#genre#
+الجزيرة الوثائقية,https://live-hls-web-ajd-gcp.thehlive.com/AJD/index.m3u8
+الشرق الوثائقية,https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+الشرق ديسكفري,https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+CGTN وثائقية,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+RT وثائقية,https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+كربلاء الوثائقية,https://ktvlive.online/stream/hls/ch3.m3u8
+العربية برامج,https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+ناسا TV 1,https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+🎓 ثقافة وتعليم,#genre#
+الثقافية السعودية,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+عمان الثقافية,https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+الكويت عربي,https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
+تلفزيون الكويت 2,https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+ستوري,https://136044159.r.cdnsun.net/storychannel.m3u8
+الحوار,https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+أكاديمية الطهاة,https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
+الأردن سياحة,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+الأردن مطبخ,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
