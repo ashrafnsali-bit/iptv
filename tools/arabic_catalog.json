@@ -301,7 +301,7 @@
       "tvgId": "AlikhbariaSyria.sy",
       "logo": "https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp",
       "group": "📰 قنوات إخبارية",
-      "url": "http://185.9.2.18/chid_423/index.m3u8"
+      "url": "https://fl-dvr.iptvcdn.tv/chid_423/index.m3u8"
     },
     {
       "name": "حلب اليوم",
@@ -596,7 +596,7 @@
       "tvgId": "NileDrama.eg",
       "logo": "https://i.imgur.com/FasJFMM.png",
       "group": "🎬 أفلام",
-      "url": "http://185.9.2.18/chid_352/index.m3u8"
+      "url": "https://fl-dvr.iptvcdn.tv/chid_352/index.m3u8"
     },
     {
       "name": "MBC دراما",
@@ -1458,7 +1458,7 @@
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
     },
     {
-      "name": "المصرية",
+      "name": "المصرية ⚠️",
       "tvgId": "AlMasriyah.eg",
       "logo": "https://i.ibb.co/Kx7wmXCQ/almasriya.png",
       "group": "🇪🇬 قنوات مصر",
@@ -1484,7 +1484,7 @@
       "tvgId": "LBCInternational.lb",
       "logo": "https://i.imgur.com/h26xtUv.png",
       "group": "🇱🇧 قنوات الشام",
-      "url": "http://185.9.2.18/chid_521/index.m3u8"
+      "url": "https://fl-dvr.iptvcdn.tv/chid_521/index.m3u8"
     },
     {
       "name": "MTV لبنان",
@@ -1498,7 +1498,7 @@
       "tvgId": "AlJadeed.lb",
       "logo": "https://i.imgur.com/CfxR8o3.png",
       "group": "🇱🇧 قنوات الشام",
-      "url": "http://185.9.2.18/chid_391/mono.m3u8"
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8"
     },
     {
       "name": "OTV",
@@ -1666,7 +1666,7 @@
       "tvgId": "2M.ma",
       "logo": "https://i.imgur.com/PJYTfHi.png",
       "group": "🇲🇦 قنوات المغرب العربي",
-      "url": "http://185.9.2.18/chid_218/index.m3u8"
+      "url": "https://fl-dvr.iptvcdn.tv/chid_218/index.m3u8"
     },
     {
       "name": "2M Monde",
@@ -1676,7 +1676,7 @@
       "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8"
     },
     {
-      "name": "المغربية",
+      "name": "المغربية ⚠️",
       "tvgId": "AlMaghribia.ma",
       "logo": "https://i.imgur.com/7GaahYh.png",
       "group": "🇲🇦 قنوات المغرب العربي",
@@ -1687,7 +1687,7 @@
       "tvgId": "TV2.dz",
       "logo": "https://i.imgur.com/VEb631f.png",
       "group": "🇲🇦 قنوات المغرب العربي",
-      "url": "http://185.9.2.18/chid_347/index.m3u8"
+      "url": "https://fl-dvr.iptvcdn.tv/chid_347/index.m3u8"
     },
     {
       "name": "CNA الجزائر",
@@ -1771,7 +1771,7 @@
       "tvgId": "AlSharqiya.iq",
       "logo": "https://i.imgur.com/mJIG5IV.png",
       "group": "🇮🇶 قنوات العراق",
-      "url": "http://185.9.2.18/chid_144/index.m3u8"
+      "url": "https://indexforce.com/tvhighres/mystream/playlist.m3u8"
     },
     {
       "name": "الرشيد",
@@ -2009,7 +2009,7 @@
       "tvgId": "MBC2.ae",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-2-ae.png",
       "group": "🎬 أفلام",
-      "url": "http://185.9.2.18/chid_375/index.m3u8"
+      "url": "https://fl-dvr.iptvcdn.tv/chid_375/index.m3u8"
     },
     {
       "name": "beIN سبورتس إكسترا",

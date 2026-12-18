@@ -81,7 +81,7 @@ https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy" tvg-name="سوريا TV" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="📰 قنوات إخبارية",سوريا TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="AlikhbariaSyria.sy" tvg-name="الإخبارية السورية" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp" group-title="📰 قنوات إخبارية",الإخبارية السورية
-http://185.9.2.18/chid_423/index.m3u8
+https://fl-dvr.iptvcdn.tv/chid_423/index.m3u8
 #EXTINF:-1 tvg-id="HalabTodayTV.sy" tvg-name="حلب اليوم" tvg-logo="" group-title="📰 قنوات إخبارية",حلب اليوم
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy" tvg-name="ولات" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="📰 قنوات إخبارية",ولات
@@ -190,7 +190,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="MBC1Egypt.eg" tvg-name="MBC 1 مصر" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="🇪🇬 قنوات مصر",MBC 1 مصر
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
-#EXTINF:-1 tvg-id="AlMasriyah.eg" tvg-name="المصرية" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="🇪🇬 قنوات مصر",المصرية
+#EXTINF:-1 tvg-id="AlMasriyah.eg" tvg-name="المصرية ⚠️" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="🇪🇬 قنوات مصر",المصرية ⚠️
 http://185.9.2.18/chid_247/index.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg" tvg-name="وطن مصر" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="🇪🇬 قنوات مصر",وطن مصر
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
@@ -202,11 +202,11 @@ https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playl
 #EXTVLCOPT:http-referrer=https://www.rotana.net/
 https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="LBCInternational.lb" tvg-name="LBC الدولية" tvg-logo="https://i.imgur.com/h26xtUv.png" group-title="🇱🇧 قنوات الشام",LBC الدولية
-http://185.9.2.18/chid_521/index.m3u8
+https://fl-dvr.iptvcdn.tv/chid_521/index.m3u8
 #EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV لبنان" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="🇱🇧 قنوات الشام",MTV لبنان
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb" tvg-name="الجديد" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="🇱🇧 قنوات الشام",الجديد
-http://185.9.2.18/chid_391/mono.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="OTV.lb" tvg-name="OTV" tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="🇱🇧 قنوات الشام",OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="FutureTV.lb" tvg-name="المستقبل" tvg-logo="https://i.imgur.com/OaqEpwe.png" group-title="🇱🇧 قنوات الشام",المستقبل
@@ -262,13 +262,13 @@ https://stream.panet.com/edge/halaTV/playlist.m3u8
 
 # ==================== 🇲🇦 قنوات المغرب العربي ====================
 #EXTINF:-1 tvg-id="2M.ma" tvg-name="القناة الثانية 2M" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="🇲🇦 قنوات المغرب العربي",القناة الثانية 2M
-http://185.9.2.18/chid_218/index.m3u8
+https://fl-dvr.iptvcdn.tv/chid_218/index.m3u8
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="🇲🇦 قنوات المغرب العربي",2M Monde
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
-#EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-name="المغربية" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="🇲🇦 قنوات المغرب العربي",المغربية
+#EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-name="المغربية ⚠️" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="🇲🇦 قنوات المغرب العربي",المغربية ⚠️
 http://185.9.2.18/chid_205/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="التلفزة الجزائرية 2" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇲🇦 قنوات المغرب العربي",التلفزة الجزائرية 2
-http://185.9.2.18/chid_347/index.m3u8
+https://fl-dvr.iptvcdn.tv/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA الجزائر" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="🇲🇦 قنوات المغرب العربي",CNA الجزائر
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="LibyaAlWataniya.ly" tvg-name="ليبيا الوطنية" tvg-logo="https://i.imgur.com/KSUny9D.jpeg" group-title="🇲🇦 قنوات المغرب العربي",ليبيا الوطنية
@@ -300,7 +300,7 @@ https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-id="AlIraqia.iq" tvg-name="العراقية" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="🇮🇶 قنوات العراق",العراقية
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 tvg-id="AlSharqiya.iq" tvg-name="الشرقية" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="🇮🇶 قنوات العراق",الشرقية
-http://185.9.2.18/chid_144/index.m3u8
+https://indexforce.com/tvhighres/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlRasheedTV.iq" tvg-name="الرشيد" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="🇮🇶 قنوات العراق",الرشيد
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="الأولى العراقية" tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="🇮🇶 قنوات العراق",الأولى العراقية

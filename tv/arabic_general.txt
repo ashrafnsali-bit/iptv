@@ -38,7 +38,7 @@ i24NEWS عربي,https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_AR
 أنوار 2,https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
 شمس,https://stream.shams.tv/hls/stream.m3u8
 سوريا TV,https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-الإخبارية السورية,http://185.9.2.18/chid_423/index.m3u8
+الإخبارية السورية,https://fl-dvr.iptvcdn.tv/chid_423/index.m3u8
 حلب اليوم,https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 ولات,https://stream.badinan.xyz/welat/tv/playlist.m3u8
 مكملين,https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
@@ -93,14 +93,14 @@ SBC,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b
 MBC مصر,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
 MBC مصر 2,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 MBC 1 مصر,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
-المصرية,http://185.9.2.18/chid_247/index.m3u8
+المصرية ⚠️,http://185.9.2.18/chid_247/index.m3u8
 وطن مصر,https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 الحياة,https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 🇱🇧 قنوات الشام,#genre#
 LBC,https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
-LBC الدولية,http://185.9.2.18/chid_521/index.m3u8
+LBC الدولية,https://fl-dvr.iptvcdn.tv/chid_521/index.m3u8
 MTV لبنان,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
-الجديد,http://185.9.2.18/chid_391/mono.m3u8
+الجديد,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
 OTV,https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 المستقبل,https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
 تلفزيون لبنان,https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
@@ -128,10 +128,10 @@ OTV,https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 قدسنا تي في,https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 هالا تي في,https://stream.panet.com/edge/halaTV/playlist.m3u8
 🇲🇦 قنوات المغرب العربي,#genre#
-القناة الثانية 2M,http://185.9.2.18/chid_218/index.m3u8
+القناة الثانية 2M,https://fl-dvr.iptvcdn.tv/chid_218/index.m3u8
 2M Monde,https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
-المغربية,http://185.9.2.18/chid_205/index.m3u8
-التلفزة الجزائرية 2,http://185.9.2.18/chid_347/index.m3u8
+المغربية ⚠️,http://185.9.2.18/chid_205/index.m3u8
+التلفزة الجزائرية 2,https://fl-dvr.iptvcdn.tv/chid_347/index.m3u8
 CNA الجزائر,https://live.creacast.com/cna/stream/playlist.m3u8
 ليبيا الوطنية,https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
 التناصح,https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
@@ -147,7 +147,7 @@ RASD,https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
 إليسا تي في,https://tv.elyssatv.com/live/master.m3u8
 🇮🇶 قنوات العراق,#genre#
 العراقية,https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
-الشرقية,http://185.9.2.18/chid_144/index.m3u8
+الشرقية,https://indexforce.com/tvhighres/mystream/playlist.m3u8
 الرشيد,https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 الأولى العراقية,https://live.alawla.tv/hls/stream.m3u8
 MBC العراق,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
