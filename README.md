@@ -82,7 +82,7 @@ permalink: /
   </tr>
 </table>
 
-<p>مشغّل المتصفح الجاهز: <a href="./web_player.html">web_player.html</a> — يعرض 340 قناة مع البحث والمفضلة.</p>
+<p>مشغّل المتصفح الجاهز: <a href="./web_player.html">web_player.html</a> — يعرض 339 قناة مع البحث والمفضلة.</p>
 
 ------
 
