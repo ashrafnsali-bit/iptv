@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-18",
   "epg": "http://epg.51zmt.top:8000/e.xml",
   "source": "iptv-org + قوائم مجانية عامة (تم التحقق من كل رابط قبل الإضافة)",
   "groups": [
@@ -546,14 +546,15 @@
       "tvgId": "RotanaCinemaEgypt.eg",
       "logo": "https://i.imgur.com/dGlKoLW.png",
       "group": "🎬 أفلام",
-      "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "روتانا كلاسيك",
       "tvgId": "RotanaClassic.sa",
       "logo": "https://i.imgur.com/pMMUvkt.png",
       "group": "🎬 أفلام",
-      "url": "https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
     },
     {
       "name": "أفلام أكشن",
@@ -630,14 +631,16 @@
       "tvgId": "RotanaDrama.sa",
       "logo": "https://i.imgur.com/btnhPjZ.png",
       "group": "📺 مسلسلات ودراما",
-      "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "روتانا كوميدي",
       "tvgId": "RotanaComedy.sa",
       "logo": "https://i.imgur.com/IlT8U6S.png",
       "group": "📺 مسلسلات ودراما",
-      "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "باب الحارة",
@@ -812,7 +815,8 @@
       "tvgId": "AlResalah.sa",
       "logo": "https://i.imgur.com/7o4HgrP.png",
       "group": "🕌 قنوات إسلامية",
-      "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "اقرأ",
@@ -1127,21 +1131,23 @@
       "tvgId": "RotanaMusic.sa",
       "logo": "https://i.imgur.com/2zFQbQi.png",
       "group": "🎵 موسيقى وطرب",
-      "url": "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "روتانا كليب",
       "tvgId": "RotanaClip.sa",
       "logo": "https://i.imgur.com/nhREk0o.png",
       "group": "🎵 موسيقى وطرب",
-      "url": "https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8"
     },
     {
       "name": "روتانا خليجية",
       "tvgId": "RotanaKhalijia.sa",
       "logo": "https://i.imgur.com/6HMluzv.png",
       "group": "🎵 موسيقى وطرب",
-      "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "مزيكا",
@@ -1435,7 +1441,7 @@
       "tvgId": "MBCMasr.eg",
       "logo": "https://i.imgur.com/o2elx0u.png",
       "group": "🇪🇬 قنوات مصر",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"
     },
     {
       "name": "MBC مصر 2",
@@ -1470,7 +1476,8 @@
       "tvgId": "LBC.sa",
       "logo": "",
       "group": "🇱🇧 قنوات الشام",
-      "url": "https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8"
+      "url": "https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "referrer": "https://www.rotana.net/"
     },
     {
       "name": "LBC الدولية",
@@ -1484,7 +1491,7 @@
       "tvgId": "MTVLebanon.lb",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",
       "group": "🇱🇧 قنوات الشام",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8"
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8"
     },
     {
       "name": "الجديد",
@@ -2381,6 +2388,83 @@
       "logo": "",
       "group": "👶 أطفال وكرتون",
       "url": "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8"
+    },
+    {
+      "name": "سامراء",
+      "tvgId": "SamarraTV.iq",
+      "logo": "",
+      "group": "🇮🇶 قنوات العراق",
+      "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8"
+    },
+    {
+      "name": "NRT الرياضية",
+      "tvgId": "NRTSport.iq",
+      "logo": "",
+      "group": "⚽ قنوات رياضية",
+      "url": "https://andam.uk/ytlive/nrtsport/index.m3u8"
+    },
+    {
+      "name": "المرجعيات العربية",
+      "tvgId": "MarjaeyatTVArabic.iq",
+      "logo": "",
+      "group": "🕌 قنوات إسلامية",
+      "url": "https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8"
+    },
+    {
+      "name": "إن تي في الإمارات",
+      "tvgId": "NTVUAEHD.ae",
+      "logo": "",
+      "group": "🌴 قنوات الخليج",
+      "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
+    },
+    {
+      "name": "سكاي نيوز عربية عمودي",
+      "tvgId": "SkyNewsArabiaVertical.ae",
+      "logo": "",
+      "group": "📰 قنوات إخبارية",
+      "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8"
+    },
+    {
+      "name": "الوطنية 1",
+      "tvgId": "ElWatania1.tn",
+      "logo": "",
+      "group": "🇲🇦 قنوات المغرب العربي",
+      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR"
+    },
+    {
+      "name": "الوطنية 2",
+      "tvgId": "ElWatania2.tn",
+      "logo": "",
+      "group": "🇲🇦 قنوات المغرب العربي",
+      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR"
+    },
+    {
+      "name": "إليسا تي في",
+      "tvgId": "ElyssaTV.tn",
+      "logo": "",
+      "group": "🇲🇦 قنوات المغرب العربي",
+      "url": "https://tv.elyssatv.com/live/master.m3u8"
+    },
+    {
+      "name": "فلسطين التعليمية",
+      "tvgId": "PalestineEdu.ps",
+      "logo": "",
+      "group": "🇱🇧 قنوات الشام",
+      "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8"
+    },
+    {
+      "name": "قدسنا تي في",
+      "tvgId": "QudsunaTV.ps",
+      "logo": "",
+      "group": "🇱🇧 قنوات الشام",
+      "url": "https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8"
+    },
+    {
+      "name": "هالا تي في",
+      "tvgId": "HalaTV.il",
+      "logo": "",
+      "group": "🇱🇧 قنوات الشام",
+      "url": "https://stream.panet.com/edge/halaTV/playlist.m3u8"
     }
   ]
 }

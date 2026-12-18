@@ -35,3 +35,4 @@ TYC سبورتس,https://amg26268-amg26268c14-freelivesports-emea-10267.playouts
 الكويت الرياضية (الرئيسية) ⚠️,https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 الرياضية الليبية 🔒,https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/libyasport1hd/playlist.m3u8
 برايم سبورت سوريا,https://cdn.bestream.io/prime/prime.m3u8
+NRT الرياضية,https://andam.uk/ytlive/nrtsport/index.m3u8

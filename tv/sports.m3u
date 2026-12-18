@@ -73,3 +73,5 @@ https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/libyasport1hd/playlist.m3u8
 #EXTINF:-1 tvg-id="Prime.sy" tvg-name="برايم سبورت سوريا" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="⚽ قنوات رياضية",برايم سبورت سوريا
 https://cdn.bestream.io/prime/prime.m3u8
+#EXTINF:-1 tvg-id="NRTSport.iq" tvg-name="NRT الرياضية" tvg-logo="" group-title="⚽ قنوات رياضية",NRT الرياضية
+https://andam.uk/ytlive/nrtsport/index.m3u8

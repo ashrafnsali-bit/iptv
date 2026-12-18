@@ -8,6 +8,7 @@ http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="السنة النبوية" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="🕌 قنوات إسلامية",السنة النبوية
 http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlResalah.sa" tvg-name="الرسالة" tvg-logo="https://i.imgur.com/7o4HgrP.png" group-title="🕌 قنوات إسلامية",الرسالة
+#EXTVLCOPT:http-referrer=https://www.rotana.net/
 https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="IqraaArabic.sa" tvg-name="اقرأ" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="🕌 قنوات إسلامية",اقرأ
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
@@ -103,3 +104,5 @@ https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
 #EXTINF:-1 tvg-id="AlQanat9.iq" tvg-name="القناة 9" tvg-logo="" group-title="🕌 قنوات إسلامية",القناة 9
 https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq" tvg-name="المرجعيات العربية" tvg-logo="" group-title="🕌 قنوات إسلامية",المرجعيات العربية
+https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8

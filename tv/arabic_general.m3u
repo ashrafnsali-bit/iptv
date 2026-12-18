@@ -128,6 +128,8 @@ https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="AlMasirahMubasher.ye" tvg-name="المسيرة مباشر ⚠️" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="📰 قنوات إخبارية",المسيرة مباشر ⚠️
 https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae" tvg-name="سكاي نيوز عربية عمودي" tvg-logo="" group-title="📰 قنوات إخبارية",سكاي نيوز عربية عمودي
+https://stream.skynewsarabia.com/vertical/vertical.m3u8
 
 # ==================== 📈 اقتصاد وأعمال ====================
 #EXTINF:-1 tvg-id="AlArabiyaBusiness.ae" tvg-name="العربية أسواق" tvg-logo="https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png" group-title="📈 اقتصاد وأعمال",العربية أسواق
@@ -178,10 +180,12 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 https://stream.addresses-sat.com/Alwesam/index.m3u8
 #EXTINF:-1 tvg-id="Ch4Teen.kw" tvg-name="قناة 14" tvg-logo="" group-title="🌴 قنوات الخليج",قناة 14
 https://ch14.tv/live/ch4teenclip/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVUAEHD.ae" tvg-name="إن تي في الإمارات" tvg-logo="" group-title="🌴 قنوات الخليج",إن تي في الإمارات
+https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 
 # ==================== 🇪🇬 قنوات مصر ====================
 #EXTINF:-1 tvg-id="MBCMasr.eg" tvg-name="MBC مصر" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="🇪🇬 قنوات مصر",MBC مصر
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCMasr2.eg" tvg-name="MBC مصر 2" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="🇪🇬 قنوات مصر",MBC مصر 2
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="MBC1Egypt.eg" tvg-name="MBC 1 مصر" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="🇪🇬 قنوات مصر",MBC 1 مصر
@@ -195,11 +199,12 @@ https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playl
 
 # ==================== 🇱🇧 قنوات الشام ====================
 #EXTINF:-1 tvg-id="LBC.sa" tvg-name="LBC" tvg-logo="" group-title="🇱🇧 قنوات الشام",LBC
+#EXTVLCOPT:http-referrer=https://www.rotana.net/
 https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="LBCInternational.lb" tvg-name="LBC الدولية" tvg-logo="https://i.imgur.com/h26xtUv.png" group-title="🇱🇧 قنوات الشام",LBC الدولية
 http://185.9.2.18/chid_521/index.m3u8
 #EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV لبنان" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="🇱🇧 قنوات الشام",MTV لبنان
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb" tvg-name="الجديد" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="🇱🇧 قنوات الشام",الجديد
 http://185.9.2.18/chid_391/mono.m3u8
 #EXTINF:-1 tvg-id="OTV.lb" tvg-name="OTV" tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="🇱🇧 قنوات الشام",OTV
@@ -248,6 +253,12 @@ https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 https://htvmada.mada.ps:4443/wattan/index.m3u8
 #EXTINF:-1 tvg-id="RajeenTV.ps" tvg-name="راجعين" tvg-logo="https://i.imgur.com/6Cx22ya.png" group-title="🇱🇧 قنوات الشام",راجعين
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 tvg-id="PalestineEdu.ps" tvg-name="فلسطين التعليمية" tvg-logo="" group-title="🇱🇧 قنوات الشام",فلسطين التعليمية
+https://pbc.furrera.ps/PalestineEDU/index.m3u8
+#EXTINF:-1 tvg-id="QudsunaTV.ps" tvg-name="قدسنا تي في" tvg-logo="" group-title="🇱🇧 قنوات الشام",قدسنا تي في
+https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
+#EXTINF:-1 tvg-id="HalaTV.il" tvg-name="هالا تي في" tvg-logo="" group-title="🇱🇧 قنوات الشام",هالا تي في
+https://stream.panet.com/edge/halaTV/playlist.m3u8
 
 # ==================== 🇲🇦 قنوات المغرب العربي ====================
 #EXTINF:-1 tvg-id="2M.ma" tvg-name="القناة الثانية 2M" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="🇲🇦 قنوات المغرب العربي",القناة الثانية 2M
@@ -278,6 +289,12 @@ https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-name="اليمن اليوم" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="🇲🇦 قنوات المغرب العربي",اليمن اليوم
 https://video.yementdy.tv/hls/yementoday.m3u8
+#EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="الوطنية 1" tvg-logo="" group-title="🇲🇦 قنوات المغرب العربي",الوطنية 1
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-name="الوطنية 2" tvg-logo="" group-title="🇲🇦 قنوات المغرب العربي",الوطنية 2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="إليسا تي في" tvg-logo="" group-title="🇲🇦 قنوات المغرب العربي",إليسا تي في
+https://tv.elyssatv.com/live/master.m3u8
 
 # ==================== 🇮🇶 قنوات العراق ====================
 #EXTINF:-1 tvg-id="AlIraqia.iq" tvg-name="العراقية" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="🇮🇶 قنوات العراق",العراقية
@@ -318,6 +335,8 @@ https://app-live.org/live/3268334b/index.m3u8
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ManuChat.iq" tvg-name="مانو" tvg-logo="https://i.imgur.com/voyoljW.png" group-title="🇮🇶 قنوات العراق",مانو
 https://vmi747311.contaboserver.net/hls/livetv.m3u8
+#EXTINF:-1 tvg-id="SamarraTV.iq" tvg-name="سامراء" tvg-logo="" group-title="🇮🇶 قنوات العراق",سامراء
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 
 # ==================== 🌐 قنوات عالمية ====================
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN الدولية" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="🌐 قنوات عالمية",CNN الدولية

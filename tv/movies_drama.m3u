@@ -8,9 +8,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="روتانا سينما" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="🎬 أفلام",روتانا سينما
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-name="روتانا سينما مصر" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="🎬 أفلام",روتانا سينما مصر
+#EXTVLCOPT:http-referrer=https://www.rotana.net/
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaClassic.sa" tvg-name="روتانا كلاسيك" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="🎬 أفلام",روتانا كلاسيك
-https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesAction.sa" tvg-name="أفلام أكشن" tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="🎬 أفلام",أفلام أكشن
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa" tvg-name="أفلام إثارة" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="🎬 أفلام",أفلام إثارة
@@ -36,8 +37,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 #EXTINF:-1 tvg-id="MBCDramaUSA.us" tvg-name="MBC دراما أمريكا" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="📺 مسلسلات ودراما",MBC دراما أمريكا
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
 #EXTINF:-1 tvg-id="RotanaDrama.sa" tvg-name="روتانا دراما" tvg-logo="https://i.imgur.com/btnhPjZ.png" group-title="📺 مسلسلات ودراما",روتانا دراما
+#EXTVLCOPT:http-referrer=https://www.rotana.net/
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaComedy.sa" tvg-name="روتانا كوميدي" tvg-logo="https://i.imgur.com/IlT8U6S.png" group-title="📺 مسلسلات ودراما",روتانا كوميدي
+#EXTVLCOPT:http-referrer=https://www.rotana.net/
 https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="BabAlHara.sa" tvg-name="باب الحارة" tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="📺 مسلسلات ودراما",باب الحارة
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
