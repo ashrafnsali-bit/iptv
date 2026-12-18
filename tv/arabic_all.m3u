@@ -13,6 +13,8 @@ https://live-hls-web-ajm24-gcp.thehlive.com/AJM24/index.m3u8
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHadath.sa" tvg-name="الحدث" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="📰 قنوات إخبارية",الحدث
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
+#EXTINF:-1 tvg-id="AlHadathBackup.sa" tvg-name="الحدث (بديل)" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="📰 قنوات إخبارية",الحدث (بديل)
+https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaEnglish.sa" tvg-name="العربية الإنجليزية" tvg-logo="https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png" group-title="📰 قنوات إخبارية",العربية الإنجليزية
 https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="الإخبارية السعودية" tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="📰 قنوات إخبارية",الإخبارية السعودية

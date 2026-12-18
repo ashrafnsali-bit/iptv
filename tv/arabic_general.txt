@@ -5,6 +5,7 @@
 الجزيرة مباشر 24,https://live-hls-web-ajm24-gcp.thehlive.com/AJM24/index.m3u8
 العربية,https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 الحدث,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
+الحدث (بديل),https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 العربية الإنجليزية,https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 الإخبارية السعودية,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 الشرق للأخبار,https://live-news.asharq.com/asharq.m3u8
