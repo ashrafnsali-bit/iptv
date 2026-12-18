@@ -107,7 +107,7 @@ TYC سبورتس,https://amg26268-amg26268c14-freelivesports-emea-10267.playouts
 🎬 أفلام,#genre#
 أفلام,https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 MBC بوليوود,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-روتانا سينما,https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+روتانا سينما,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 روتانا سينما مصر,https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 روتانا كلاسيك,https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
 أفلام أكشن,https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8

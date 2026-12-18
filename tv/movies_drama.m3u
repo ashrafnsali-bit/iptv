@@ -6,7 +6,7 @@ https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC بوليوود" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="🎬 أفلام",MBC بوليوود
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="روتانا سينما" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="🎬 أفلام",روتانا سينما
-https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-name="روتانا سينما مصر" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="🎬 أفلام",روتانا سينما مصر
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaClassic.sa" tvg-name="روتانا كلاسيك" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="🎬 أفلام",روتانا كلاسيك
