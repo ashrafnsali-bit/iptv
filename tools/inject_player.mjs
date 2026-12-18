@@ -12,12 +12,24 @@ const htmlPath = path.join(root, 'web_player.html');
 
 const localMode = fs.existsSync(localCatalog);
 const cat = JSON.parse(fs.readFileSync(localMode ? localCatalog : baseCatalog, 'utf8'));
+const globalPath = path.join(here, 'global_catalog.json');
+const globalCat = fs.existsSync(globalPath)
+  ? JSON.parse(fs.readFileSync(globalPath, 'utf8'))
+  : { groups: [], channels: [] };
 
-const withHeaders = cat.channels.filter((c) => c.referrer || c.userAgent);
+const seenUrls = new Set();
+const allChannels = [...cat.channels, ...(globalCat.channels || [])].filter((c) => {
+  const url = String(c.url || '').trim();
+  if (!url || seenUrls.has(url)) return false;
+  seenUrls.add(url);
+  return true;
+});
+
+const withHeaders = allChannels.filter((c) => c.referrer || c.userAgent);
 console.log('skipped (headers):', withHeaders.map((c) => c.name).join(', ') || 'none');
 
-const order = new Map(cat.groups.map((g, i) => [g, i]));
-const list = cat.channels
+const order = new Map([...(cat.groups || []), ...(globalCat.groups || [])].map((g, i) => [g, i]));
+const list = allChannels
   .filter((c) => !c.referrer && !c.userAgent)
   .sort((a, b) => (order.get(a.group) ?? 99) - (order.get(b.group) ?? 99));
 

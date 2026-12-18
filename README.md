@@ -82,7 +82,26 @@ permalink: /
   </tr>
 </table>
 
-<p>مشغّل المتصفح الجاهز: <a href="./web_player.html">web_player.html</a> — يعرض 340 قناة مع البحث والمفضلة.</p>
+<h2>🌍 القنوات العالمية المُتحقَّق منها | Verified global channels</h2>
+
+<p>أُضيفت <strong>4,998 قناة</strong> من <a href="https://github.com/iptv-org/iptv">iptv-org</a> بعد فحص <strong>11,539</strong> رابطًا (القائمة + القائمة الفرعية + مقطع فعلي). استُبعدت الروابط الميتة والمكررة. القنوات التي تحتاج <code>Referer</code>/<code>User-Agent</code> مكتوبة في ملف M3U عبر <code>#EXTVLCOPT</code> وتُستبعد من مشغّل المتصفح. قد تكون بعض القنوات محجوبة جغرافيًا أو مؤقتة حسب شبكتك.</p>
+
+<table>
+  <tr>
+    <th>القائمة</th>
+    <th>الملف</th>
+    <th>المحتوى</th>
+  </tr>
+  <tr>
+    <td>كل القنوات العالمية</td>
+    <td><a href="./tv/global_all.m3u">tv/global_all.m3u</a> · <a href="./tv/global_all.txt">.txt</a></td>
+    <td>4,998 قناة في 11 تصنيفًا</td>
+  </tr>
+</table>
+
+<p>رابط مباشر لتطبيقات IPTV: <code>https://raw.githubusercontent.com/ashrafnsali-bit/iptv/master/tv/global_all.m3u</code></p>
+
+<p>المجموع في الكتالوجين: <strong>5,347 قناة</strong>. مشغّل المتصفح الجاهز: <a href="./web_player.html">web_player.html</a> — يعرض <strong>5,183 قناة</strong> مع البحث والمفضلة (تُستبعد 164 قناة تحتاج هيدرز لا يستطيع المتصفح إرسالها).</p>
 
 ------
 
